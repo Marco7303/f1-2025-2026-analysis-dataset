@@ -1,0 +1,898 @@
+Season,Track,Position,No,Driver,Team,Starting Grid,Laps,Time/Retired,Points,Set Fastest Lap,Fastest Lap Time,Data Fix,Time Type,Gap To Winner (s),Laps Behind,Winner Race Time (s),Race Time (s),Position Num,Classified,Result Status,Started,DNF,Finished,Points Finish,Positions Gained,Starters
+2025,Australia,1,4,Lando Norris,McLaren Mercedes,1,57,1:42:06.304,25,Yes,1:22.167,,Race time,0.0,0,6126.304,6126.304,1,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Australia,2,1,Max Verstappen,Red Bull Racing Honda RBPT,3,57,+0.895,18,No,1:23.081,,Gap,0.895,0,6126.304,6127.199,2,True,"Finished, lead lap",True,False,True,True,1,20
+2025,Australia,3,63,George Russell,Mercedes,4,57,+8.481,15,No,1:25.065,,Gap,8.481,0,6126.304,6134.785,3,True,"Finished, lead lap",True,False,True,True,1,20
+2025,Australia,4,12,Kimi Antonelli,Mercedes,16,57,+10.135,12,No,1:24.901,,Gap,10.135,0,6126.304,6136.439,4,True,"Finished, lead lap",True,False,True,True,12,20
+2025,Australia,5,23,Alexander Albon,Williams Mercedes,6,57,+12.773,10,No,1:24.597,,Gap,12.773,0,6126.304,6139.077,5,True,"Finished, lead lap",True,False,True,True,1,20
+2025,Australia,6,18,Lance Stroll,Aston Martin Aramco Mercedes,13,57,+17.413,8,No,1:25.538,,Gap,17.413,0,6126.304,6143.717,6,True,"Finished, lead lap",True,False,True,True,7,20
+2025,Australia,7,27,Nico Hulkenberg,Kick Sauber Ferrari,17,57,+18.423,6,No,1:25.243,,Gap,18.423,0,6126.304,6144.727,7,True,"Finished, lead lap",True,False,True,True,10,20
+2025,Australia,8,16,Charles Leclerc,Ferrari,7,57,+19.826,4,No,1:25.271,,Gap,19.826,0,6126.304,6146.13,8,True,"Finished, lead lap",True,False,True,True,-1,20
+2025,Australia,9,81,Oscar Piastri,McLaren Mercedes,2,57,+20.448,2,No,1:23.242,,Gap,20.448,0,6126.304,6146.752,9,True,"Finished, lead lap",True,False,True,True,-7,20
+2025,Australia,10,44,Lewis Hamilton,Ferrari,8,57,+22.473,1,No,1:24.218,,Gap,22.473,0,6126.304,6148.777,10,True,"Finished, lead lap",True,False,True,True,-2,20
+2025,Australia,11,10,Pierre Gasly,Alpine Renault,9,57,+26.502,0,No,1:25.020,,Gap,26.502,0,6126.304,6152.806,11,True,"Finished, lead lap",True,False,True,False,-2,20
+2025,Australia,12,22,Yuki Tsunoda,Racing Bulls Honda RBPT,5,57,+29.884,0,No,1:24.194,,Gap,29.884,0,6126.304,6156.188,12,True,"Finished, lead lap",True,False,True,False,-7,20
+2025,Australia,13,31,Esteban Ocon,Haas Ferrari,19,57,+33.161,0,No,1:26.764,,Gap,33.161,0,6126.304,6159.465,13,True,"Finished, lead lap",True,False,True,False,6,20
+2025,Australia,14,87,Oliver Bearman,Haas Ferrari,20,57,+40.351,0,No,1:27.603,,Gap,40.351,0,6126.304,6166.655,14,True,"Finished, lead lap",True,False,True,False,6,20
+2025,Australia,NC,30,Liam Lawson,Red Bull Racing Honda RBPT,18,46,DNF,0,No,1:22.970,,DNF,,,6126.304,,,False,Retired,True,True,False,False,,20
+2025,Australia,NC,5,Gabriel Bortoleto,Kick Sauber Ferrari,15,45,DNF,0,No,1:24.192,,DNF,,,6126.304,,,False,Retired,True,True,False,False,,20
+2025,Australia,NC,14,Fernando Alonso,Aston Martin Aramco Mercedes,12,32,DNF,0,No,1:28.819,,DNF,,,6126.304,,,False,Retired,True,True,False,False,,20
+2025,Australia,NC,55,Carlos Sainz,Williams Mercedes,10,0,DNF,0,No,,,DNF,,,6126.304,,,False,Retired,True,True,False,False,,20
+2025,Australia,NC,7,Jack Doohan,Alpine Renault,14,0,DNF,0,No,,,DNF,,,6126.304,,,False,Retired,True,True,False,False,,20
+2025,Australia,NC,6,Isack Hadjar,Racing Bulls Honda RBPT,11,0,DNF,0,No,,,DNF,,,6126.304,,,False,Retired,True,True,False,False,,20
+2025,China,1,81,Oscar Piastri,McLaren Mercedes,1,56,1:30:55.026,25,No,1:35.520,,Race time,0.0,0,5455.026,5455.026,1,True,"Finished, lead lap",True,False,True,True,0,20
+2025,China,2,4,Lando Norris,McLaren Mercedes,3,56,+9.748,18,No,1:35.454,,Gap,9.748,0,5455.026,5464.774,2,True,"Finished, lead lap",True,False,True,True,1,20
+2025,China,3,63,George Russell,Mercedes,2,56,+11.097,15,No,1:35.816,,Gap,11.097,0,5455.026,5466.123,3,True,"Finished, lead lap",True,False,True,True,-1,20
+2025,China,4,1,Max Verstappen,Red Bull Racing Honda RBPT,4,56,+16.656,12,No,1:35.488,,Gap,16.656,0,5455.026,5471.682,4,True,"Finished, lead lap",True,False,True,True,0,20
+2025,China,5,31,Esteban Ocon,Haas Ferrari,11,56,+49.969,10,No,1:35.740,,Gap,49.969,0,5455.026,5504.995,5,True,"Finished, lead lap",True,False,True,True,6,20
+2025,China,6,12,Kimi Antonelli,Mercedes,8,56,+53.748,8,No,1:36.046,,Gap,53.748,0,5455.026,5508.774,6,True,"Finished, lead lap",True,False,True,True,2,20
+2025,China,7,23,Alexander Albon,Williams Mercedes,10,56,+56.321,6,No,1:36.254,,Gap,56.321,0,5455.026,5511.347,7,True,"Finished, lead lap",True,False,True,True,3,20
+2025,China,8,87,Oliver Bearman,Haas Ferrari,17,56,+61.303,4,No,1:36.363,,Gap,61.303,0,5455.026,5516.329,8,True,"Finished, lead lap",True,False,True,True,9,20
+2025,China,9,18,Lance Stroll,Aston Martin Aramco Mercedes,14,56,+70.204,2,No,1:36.044,,Gap,70.204,0,5455.026,5525.23,9,True,"Finished, lead lap",True,False,True,True,5,20
+2025,China,10,55,Carlos Sainz,Williams Mercedes,15,56,+76.387,1,No,1:36.779,,Gap,76.387,0,5455.026,5531.413,10,True,"Finished, lead lap",True,False,True,True,5,20
+2025,China,11,6,Isack Hadjar,Racing Bulls Honda RBPT,7,56,+78.875,0,No,1:35.868,,Gap,78.875,0,5455.026,5533.901,11,True,"Finished, lead lap",True,False,True,False,-4,20
+2025,China,12,30,Liam Lawson,Red Bull Racing Honda RBPT,20,56,+81.147,0,No,1:35.985,,Gap,81.147,0,5455.026,5536.173,12,True,"Finished, lead lap",True,False,True,False,8,20
+2025,China,13,7,Jack Doohan,Alpine Renault,18,56,+88.401,0,No,1:36.424,,Gap,88.401,0,5455.026,5543.427,13,True,"Finished, lead lap",True,False,True,False,5,20
+2025,China,14,5,Gabriel Bortoleto,Kick Sauber Ferrari,19,55,+1 lap,0,No,1:35.874,,Laps behind,,1,5455.026,,14,True,"Finished, lapped",True,False,True,False,5,20
+2025,China,15,27,Nico Hulkenberg,Kick Sauber Ferrari,12,55,+1 lap,0,No,1:37.275,,Laps behind,,1,5455.026,,15,True,"Finished, lapped",True,False,True,False,-3,20
+2025,China,16,22,Yuki Tsunoda,Racing Bulls Honda RBPT,9,55,+1 lap,0,No,1:35.871,,Laps behind,,1,5455.026,,16,True,"Finished, lapped",True,False,True,False,-7,20
+2025,China,NC,14,Fernando Alonso,Aston Martin Aramco Mercedes,13,4,DNF,0,No,1:39.256,,DNF,,,5455.026,,,False,Retired,True,True,False,False,,20
+2025,China,DQ,16,Charles Leclerc,Ferrari,6,0,DSQ,0,No,1:36.157,,DSQ,,,5455.026,,,False,Disqualified,True,False,False,False,,20
+2025,China,DQ,44,Lewis Hamilton,Ferrari,5,0,DSQ,0,Yes,1:35.069,,DSQ,,,5455.026,,,False,Disqualified,True,False,False,False,,20
+2025,China,DQ,10,Pierre Gasly,Alpine Renault,16,0,DSQ,0,No,1:36.425,,DSQ,,,5455.026,,,False,Disqualified,True,False,False,False,,20
+2025,Japan,1,1,Max Verstappen,Red Bull Racing Honda RBPT,1,53,1:22:06.983,25,No,1:31.041,,Race time,0.0,0,4926.983,4926.983,1,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Japan,2,4,Lando Norris,McLaren Mercedes,2,53,+1.423,18,No,1:31.116,,Gap,1.423,0,4926.983,4928.406,2,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Japan,3,81,Oscar Piastri,McLaren Mercedes,3,53,+2.129,15,No,1:31.039,,Gap,2.129,0,4926.983,4929.112,3,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Japan,4,16,Charles Leclerc,Ferrari,4,53,+16.097,12,No,1:31.469,,Gap,16.097,0,4926.983,4943.08,4,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Japan,5,63,George Russell,Mercedes,5,53,+17.362,10,No,1:31.357,,Gap,17.362,0,4926.983,4944.345,5,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Japan,6,12,Kimi Antonelli,Mercedes,6,53,+18.671,8,Yes,1:30.965,,Gap,18.671,0,4926.983,4945.654,6,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Japan,7,44,Lewis Hamilton,Ferrari,8,53,+29.182,6,No,1:31.406,,Gap,29.182,0,4926.983,4956.165,7,True,"Finished, lead lap",True,False,True,True,1,20
+2025,Japan,8,6,Isack Hadjar,Racing Bulls Honda RBPT,7,53,+37.134,4,No,1:31.317,,Gap,37.134,0,4926.983,4964.117,8,True,"Finished, lead lap",True,False,True,True,-1,20
+2025,Japan,9,23,Alexander Albon,Williams Mercedes,9,53,+40.367,2,No,1:31.125,,Gap,40.367,0,4926.983,4967.35,9,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Japan,10,87,Oliver Bearman,Haas Ferrari,10,53,+54.529,1,No,1:32.006,,Gap,54.529,0,4926.983,4981.512,10,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Japan,11,14,Fernando Alonso,Aston Martin Aramco Mercedes,12,53,+57.333,0,No,1:31.770,,Gap,57.333,0,4926.983,4984.316,11,True,"Finished, lead lap",True,False,True,False,1,20
+2025,Japan,12,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,14,53,+58.401,0,No,1:31.871,,Gap,58.401,0,4926.983,4985.384,12,True,"Finished, lead lap",True,False,True,False,2,20
+2025,Japan,13,10,Pierre Gasly,Alpine Renault,11,53,+62.122,0,No,1:31.820,,Gap,62.122,0,4926.983,4989.105,13,True,"Finished, lead lap",True,False,True,False,-2,20
+2025,Japan,14,55,Carlos Sainz,Williams Mercedes,15,53,+74.129,0,No,1:31.106,,Gap,74.129,0,4926.983,5001.112,14,True,"Finished, lead lap",True,False,True,False,1,20
+2025,Japan,15,7,Jack Doohan,Alpine Renault,19,53,+81.314,0,No,1:32.685,,Gap,81.314,0,4926.983,5008.297,15,True,"Finished, lead lap",True,False,True,False,4,20
+2025,Japan,16,27,Nico Hulkenberg,Kick Sauber Ferrari,16,53,+81.957,0,No,1:32.572,,Gap,81.957,0,4926.983,5008.94,16,True,"Finished, lead lap",True,False,True,False,0,20
+2025,Japan,17,30,Liam Lawson,Racing Bulls Honda RBPT,13,53,+82.734,0,No,1:32.043,,Gap,82.734,0,4926.983,5009.717,17,True,"Finished, lead lap",True,False,True,False,-4,20
+2025,Japan,18,31,Esteban Ocon,Haas Ferrari,18,53,+83.438,0,No,1:31.967,,Gap,83.438,0,4926.983,5010.421,18,True,"Finished, lead lap",True,False,True,False,0,20
+2025,Japan,19,5,Gabriel Bortoleto,Kick Sauber Ferrari,17,53,+83.897,0,No,1:32.034,,Gap,83.897,0,4926.983,5010.88,19,True,"Finished, lead lap",True,False,True,False,-2,20
+2025,Japan,20,18,Lance Stroll,Aston Martin Aramco Mercedes,20,52,+1 lap,0,No,1:32.052,,Laps behind,,1,4926.983,,20,True,"Finished, lapped",True,False,True,False,0,20
+2025,Bahrain,1,81,Oscar Piastri,McLaren Mercedes,1,57,1:35:39.435,25,Yes,1:35.140,,Race time,0.0,0,5739.435,5739.435,1,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Bahrain,2,63,George Russell,Mercedes,3,57,+15.499,18,No,1:35.518,,Gap,15.499,0,5739.435,5754.934,2,True,"Finished, lead lap",True,False,True,True,1,20
+2025,Bahrain,3,4,Lando Norris,McLaren Mercedes,6,57,+16.273,15,No,1:35.728,,Gap,16.273,0,5739.435,5755.708,3,True,"Finished, lead lap",True,False,True,True,3,20
+2025,Bahrain,4,16,Charles Leclerc,Ferrari,2,57,+19.679,12,No,1:36.132,,Gap,19.679,0,5739.435,5759.114,4,True,"Finished, lead lap",True,False,True,True,-2,20
+2025,Bahrain,5,44,Lewis Hamilton,Ferrari,9,57,+27.993,10,No,1:36.235,,Gap,27.993,0,5739.435,5767.428,5,True,"Finished, lead lap",True,False,True,True,4,20
+2025,Bahrain,6,1,Max Verstappen,Red Bull Racing Honda RBPT,7,57,+24.395,8,No,1:36.167,,Gap,24.395,0,5739.435,5763.83,6,True,"Finished, lead lap",True,False,True,True,1,20
+2025,Bahrain,7,10,Pierre Gasly,Alpine Renault,4,57,+36.002,6,No,1:36.531,,Gap,36.002,0,5739.435,5775.437,7,True,"Finished, lead lap",True,False,True,True,-3,20
+2025,Bahrain,8,31,Esteban Ocon,Haas Ferrari,14,57,+44.244,4,No,1:37.098,,Gap,44.244,0,5739.435,5783.679,8,True,"Finished, lead lap",True,False,True,True,6,20
+2025,Bahrain,9,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,10,57,+45.061,2,No,1:37.225,,Gap,45.061,0,5739.435,5784.496,9,True,"Finished, lead lap",True,False,True,True,1,20
+2025,Bahrain,10,87,Oliver Bearman,Haas Ferrari,20,57,+47.594,1,No,1:37.303,,Gap,47.594,0,5739.435,5787.029,10,True,"Finished, lead lap",True,False,True,True,10,20
+2025,Bahrain,11,12,Kimi Antonelli,Mercedes,5,57,+48.016,0,No,1:36.690,,Gap,48.016,0,5739.435,5787.451,11,True,"Finished, lead lap",True,False,True,False,-6,20
+2025,Bahrain,12,23,Alexander Albon,Williams Mercedes,15,57,+48.839,0,No,1:37.141,,Gap,48.839,0,5739.435,5788.274,12,True,"Finished, lead lap",True,False,True,False,3,20
+2025,Bahrain,13,6,Isack Hadjar,Racing Bulls Honda RBPT,12,57,+56.314,0,No,1:36.952,,Gap,56.314,0,5739.435,5795.749,13,True,"Finished, lead lap",True,False,True,False,-1,20
+2025,Bahrain,14,7,Jack Doohan,Alpine Renault,11,57,+57.806,0,No,1:36.682,,Gap,57.806,0,5739.435,5797.241,14,True,"Finished, lead lap",True,False,True,False,-3,20
+2025,Bahrain,15,14,Fernando Alonso,Aston Martin Aramco Mercedes,13,57,+60.340,0,No,1:37.906,,Gap,60.34,0,5739.435,5799.775,15,True,"Finished, lead lap",True,False,True,False,-2,20
+2025,Bahrain,16,30,Liam Lawson,Racing Bulls Honda RBPT,17,57,+64.435,0,No,1:37.380,,Gap,64.435,0,5739.435,5803.87,16,True,"Finished, lead lap",True,False,True,False,1,20
+2025,Bahrain,17,18,Lance Stroll,Aston Martin Aramco Mercedes,19,57,+65.489,0,No,1:38.064,,Gap,65.489,0,5739.435,5804.924,17,True,"Finished, lead lap",True,False,True,False,2,20
+2025,Bahrain,18,5,Gabriel Bortoleto,Kick Sauber Ferrari,18,57,+66.872,0,No,1:38.006,,Gap,66.872,0,5739.435,5806.307,18,True,"Finished, lead lap",True,False,True,False,0,20
+2025,Bahrain,NC,55,Carlos Sainz,Williams Mercedes,8,45,DNF,0,No,1:36.954,,DNF,,,5739.435,,,False,Retired,True,True,False,False,,20
+2025,Bahrain,DQ,27,Nico Hulkenberg,Kick Sauber Ferrari,16,0,DSQ,0,No,1:37.338,,DSQ,,,5739.435,,,False,Disqualified,True,False,False,False,,20
+2025,Saudi Arabia,1,81,Oscar Piastri,McLaren Mercedes,2,50,1:21:06.758,25,No,1:32.228,,Race time,0.0,0,4866.758,4866.758,1,True,"Finished, lead lap",True,False,True,True,1,20
+2025,Saudi Arabia,2,1,Max Verstappen,Red Bull Racing Honda RBPT,1,50,+2.843,18,No,1:32.280,,Gap,2.843,0,4866.758,4869.601,2,True,"Finished, lead lap",True,False,True,True,-1,20
+2025,Saudi Arabia,3,16,Charles Leclerc,Ferrari,4,50,+8.104,15,No,1:32.192,,Gap,8.104,0,4866.758,4874.862,3,True,"Finished, lead lap",True,False,True,True,1,20
+2025,Saudi Arabia,4,4,Lando Norris,McLaren Mercedes,10,50,+9.196,12,Yes,1:31.778,,Gap,9.196,0,4866.758,4875.954,4,True,"Finished, lead lap",True,False,True,True,6,20
+2025,Saudi Arabia,5,63,George Russell,Mercedes,3,50,+27.236,10,No,1:32.893,,Gap,27.236,0,4866.758,4893.994,5,True,"Finished, lead lap",True,False,True,True,-2,20
+2025,Saudi Arabia,6,12,Kimi Antonelli,Mercedes,5,50,+34.688,8,No,1:32.396,,Gap,34.688,0,4866.758,4901.446,6,True,"Finished, lead lap",True,False,True,True,-1,20
+2025,Saudi Arabia,7,44,Lewis Hamilton,Ferrari,7,50,+39.073,6,No,1:32.600,,Gap,39.073,0,4866.758,4905.831,7,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Saudi Arabia,8,55,Carlos Sainz,Williams Mercedes,6,50,+64.630,4,No,1:32.466,,Gap,64.63,0,4866.758,4931.388,8,True,"Finished, lead lap",True,False,True,True,-2,20
+2025,Saudi Arabia,9,23,Alexander Albon,Williams Mercedes,11,50,+66.515,2,No,1:33.477,,Gap,66.515,0,4866.758,4933.273,9,True,"Finished, lead lap",True,False,True,True,2,20
+2025,Saudi Arabia,10,6,Isack Hadjar,Racing Bulls Honda RBPT,14,50,+67.091,1,No,1:33.257,,Gap,67.091,0,4866.758,4933.849,10,True,"Finished, lead lap",True,False,True,True,4,20
+2025,Saudi Arabia,11,14,Fernando Alonso,Aston Martin Aramco Mercedes,13,50,+75.917,0,No,1:33.009,,Gap,75.917,0,4866.758,4942.675,11,True,"Finished, lead lap",True,False,True,False,2,20
+2025,Saudi Arabia,12,30,Liam Lawson,Racing Bulls Honda RBPT,12,50,+78.451,0,No,1:32.998,,Gap,78.451,0,4866.758,4945.209,12,True,"Finished, lead lap",True,False,True,False,0,20
+2025,Saudi Arabia,13,87,Oliver Bearman,Haas Ferrari,15,50,+79.194,0,No,1:33.238,,Gap,79.194,0,4866.758,4945.952,13,True,"Finished, lead lap",True,False,True,False,2,20
+2025,Saudi Arabia,14,31,Esteban Ocon,Haas Ferrari,19,50,+99.723,0,No,1:34.309,,Gap,99.723,0,4866.758,4966.481,14,True,"Finished, lead lap",True,False,True,False,5,20
+2025,Saudi Arabia,15,27,Nico Hulkenberg,Kick Sauber Ferrari,18,49,+1 lap,0,No,1:33.446,,Laps behind,,1,4866.758,,15,True,"Finished, lapped",True,False,True,False,3,20
+2025,Saudi Arabia,16,18,Lance Stroll,Aston Martin Aramco Mercedes,16,49,+1 lap,0,No,1:32.745,,Laps behind,,1,4866.758,,16,True,"Finished, lapped",True,False,True,False,0,20
+2025,Saudi Arabia,17,7,Jack Doohan,Alpine Renault,17,49,+1 lap,0,No,1:33.150,,Laps behind,,1,4866.758,,17,True,"Finished, lapped",True,False,True,False,0,20
+2025,Saudi Arabia,18,5,Gabriel Bortoleto,Kick Sauber Ferrari,20,49,+1 lap,0,No,1:34.447,,Laps behind,,1,4866.758,,18,True,"Finished, lapped",True,False,True,False,2,20
+2025,Saudi Arabia,NC,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,8,1,DNF,0,No,,,DNF,,,4866.758,,,False,Retired,True,True,False,False,,20
+2025,Saudi Arabia,NC,10,Pierre Gasly,Alpine Renault,9,0,DNF,0,No,,,DNF,,,4866.758,,,False,Retired,True,True,False,False,,20
+2025,Miami,1,81,Oscar Piastri,McLaren Mercedes,4,57,1:28:51.587,25,No,1:29.822,,Race time,0.0,0,5331.587,5331.587,1,True,"Finished, lead lap",True,False,True,True,3,20
+2025,Miami,2,4,Lando Norris,McLaren Mercedes,2,57,+4.630,18,Yes,1:29.746,,Gap,4.63,0,5331.587,5336.217,2,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Miami,3,63,George Russell,Mercedes,5,57,+37.644,15,No,1:30.318,,Gap,37.644,0,5331.587,5369.231,3,True,"Finished, lead lap",True,False,True,True,2,20
+2025,Miami,4,1,Max Verstappen,Red Bull Racing Honda RBPT,1,57,+39.956,12,No,1:30.466,,Gap,39.956,0,5331.587,5371.543,4,True,"Finished, lead lap",True,False,True,True,-3,20
+2025,Miami,5,23,Alexander Albon,Williams Mercedes,7,57,+48.067,10,No,1:30.482,,Gap,48.067,0,5331.587,5379.654,5,True,"Finished, lead lap",True,False,True,True,2,20
+2025,Miami,6,12,Kimi Antonelli,Mercedes,3,57,+55.502,8,No,1:30.795,,Gap,55.502,0,5331.587,5387.089,6,True,"Finished, lead lap",True,False,True,True,-3,20
+2025,Miami,7,16,Charles Leclerc,Ferrari,8,57,+57.036,6,No,1:30.461,,Gap,57.036,0,5331.587,5388.623,7,True,"Finished, lead lap",True,False,True,True,1,20
+2025,Miami,8,44,Lewis Hamilton,Ferrari,12,57,+60.186,4,No,1:30.562,,Gap,60.186,0,5331.587,5391.773,8,True,"Finished, lead lap",True,False,True,True,4,20
+2025,Miami,9,55,Carlos Sainz,Williams Mercedes,6,57,+60.577,2,No,1:30.703,,Gap,60.577,0,5331.587,5392.164,9,True,"Finished, lead lap",True,False,True,True,-3,20
+2025,Miami,10,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,10,57,+74.434,1,No,1:30.964,,Gap,74.434,0,5331.587,5406.021,10,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Miami,11,6,Isack Hadjar,Racing Bulls Honda RBPT,11,57,+74.602,0,No,1:30.971,,Gap,74.602,0,5331.587,5406.189,11,True,"Finished, lead lap",True,False,True,False,0,20
+2025,Miami,12,31,Esteban Ocon,Haas Ferrari,9,57,+82.006,0,No,1:31.122,,Gap,82.006,0,5331.587,5413.593,12,True,"Finished, lead lap",True,False,True,False,-3,20
+2025,Miami,13,10,Pierre Gasly,Alpine Renault,20,57,+90.445,0,No,1:31.159,,Gap,90.445,0,5331.587,5422.032,13,True,"Finished, lead lap",True,False,True,False,7,20
+2025,Miami,14,27,Nico Hulkenberg,Kick Sauber Ferrari,16,56,+1 lap,0,No,1:31.015,,Laps behind,,1,5331.587,,14,True,"Finished, lapped",True,False,True,False,2,20
+2025,Miami,15,14,Fernando Alonso,Aston Martin Aramco Mercedes,17,56,+1 lap,0,No,1:31.287,,Laps behind,,1,5331.587,,15,True,"Finished, lapped",True,False,True,False,2,20
+2025,Miami,16,18,Lance Stroll,Aston Martin Aramco Mercedes,18,56,+1 lap,0,No,1:31.769,,Laps behind,,1,5331.587,,16,True,"Finished, lapped",True,False,True,False,2,20
+2025,Miami,NC,30,Liam Lawson,Racing Bulls Honda RBPT,15,36,DNF,0,No,1:31.770,,DNF,,,5331.587,,,False,Retired,True,True,False,False,,20
+2025,Miami,NC,5,Gabriel Bortoleto,Kick Sauber Ferrari,13,30,DNF,0,No,1:32.328,,DNF,,,5331.587,,,False,Retired,True,True,False,False,,20
+2025,Miami,NC,87,Oliver Bearman,Haas Ferrari,19,27,DNF,0,No,1:32.680,,DNF,,,5331.587,,,False,Retired,True,True,False,False,,20
+2025,Miami,NC,7,Jack Doohan,Alpine Renault,14,0,DNF,0,No,,,DNF,,,5331.587,,,False,Retired,True,True,False,False,,20
+2025,Emilia-Romagna,1,1,Max Verstappen,Red Bull Racing Honda RBPT,2,63,1:31:33.199,25,Yes,1:17.988,,Race time,0.0,0,5493.199,5493.199,1,True,"Finished, lead lap",True,False,True,True,1,20
+2025,Emilia-Romagna,2,4,Lando Norris,McLaren Mercedes,4,63,+6.109,18,No,1:18.311,,Gap,6.109,0,5493.199,5499.308,2,True,"Finished, lead lap",True,False,True,True,2,20
+2025,Emilia-Romagna,3,81,Oscar Piastri,McLaren Mercedes,1,63,+12.956,15,No,1:18.894,,Gap,12.956,0,5493.199,5506.155,3,True,"Finished, lead lap",True,False,True,True,-2,20
+2025,Emilia-Romagna,4,44,Lewis Hamilton,Ferrari,12,63,+14.356,12,No,1:18.265,,Gap,14.356,0,5493.199,5507.555,4,True,"Finished, lead lap",True,False,True,True,8,20
+2025,Emilia-Romagna,5,23,Alexander Albon,Williams Mercedes,7,63,+17.945,10,No,1:18.289,,Gap,17.945,0,5493.199,5511.144,5,True,"Finished, lead lap",True,False,True,True,2,20
+2025,Emilia-Romagna,6,16,Charles Leclerc,Ferrari,11,63,+20.774,8,No,1:19.048,,Gap,20.774,0,5493.199,5513.973,6,True,"Finished, lead lap",True,False,True,True,5,20
+2025,Emilia-Romagna,7,63,George Russell,Mercedes,3,63,+22.304,6,No,1:19.733,,Gap,22.304,0,5493.199,5515.503,7,True,"Finished, lead lap",True,False,True,True,-4,20
+2025,Emilia-Romagna,8,55,Carlos Sainz,Williams Mercedes,6,63,+22.898,4,No,1:19.836,,Gap,22.898,0,5493.199,5516.097,8,True,"Finished, lead lap",True,False,True,True,-2,20
+2025,Emilia-Romagna,9,6,Isack Hadjar,Racing Bulls Honda RBPT,9,63,+23.586,2,No,1:19.473,,Gap,23.586,0,5493.199,5516.785,9,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Emilia-Romagna,10,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,20,63,+26.446,1,No,1:20.039,,Gap,26.446,0,5493.199,5519.645,10,True,"Finished, lead lap",True,False,True,True,10,20
+2025,Emilia-Romagna,11,14,Fernando Alonso,Aston Martin Aramco Mercedes,5,63,+27.250,0,No,1:19.894,,Gap,27.25,0,5493.199,5520.449,11,True,"Finished, lead lap",True,False,True,False,-6,20
+2025,Emilia-Romagna,12,27,Nico Hulkenberg,Kick Sauber Ferrari,17,63,+30.296,0,No,1:20.401,,Gap,30.296,0,5493.199,5523.495,12,True,"Finished, lead lap",True,False,True,False,5,20
+2025,Emilia-Romagna,13,10,Pierre Gasly,Alpine Renault,10,63,+31.424,0,No,1:20.398,,Gap,31.424,0,5493.199,5524.623,13,True,"Finished, lead lap",True,False,True,False,-3,20
+2025,Emilia-Romagna,14,30,Liam Lawson,Racing Bulls Honda RBPT,15,63,+32.511,0,No,1:20.501,,Gap,32.511,0,5493.199,5525.71,14,True,"Finished, lead lap",True,False,True,False,1,20
+2025,Emilia-Romagna,15,18,Lance Stroll,Aston Martin Aramco Mercedes,8,63,+32.993,0,No,1:20.501,,Gap,32.993,0,5493.199,5526.192,15,True,"Finished, lead lap",True,False,True,False,-7,20
+2025,Emilia-Romagna,16,43,Franco Colapinto,Alpine Renault,16,63,+33.411,0,No,1:20.345,,Gap,33.411,0,5493.199,5526.61,16,True,"Finished, lead lap",True,False,True,False,0,20
+2025,Emilia-Romagna,17,87,Oliver Bearman,Haas Ferrari,19,63,+33.808,0,No,1:19.521,,Gap,33.808,0,5493.199,5527.007,17,True,"Finished, lead lap",True,False,True,False,2,20
+2025,Emilia-Romagna,18,5,Gabriel Bortoleto,Kick Sauber Ferrari,14,63,+38.572,0,No,1:20.630,,Gap,38.572,0,5493.199,5531.771,18,True,"Finished, lead lap",True,False,True,False,-4,20
+2025,Emilia-Romagna,NC,12,Kimi Antonelli,Mercedes,13,44,DNF,0,No,1:20.620,,DNF,,,5493.199,,,False,Retired,True,True,False,False,,20
+2025,Emilia-Romagna,NC,31,Esteban Ocon,Haas Ferrari,18,27,DNF,0,No,1:21.413,,DNF,,,5493.199,,,False,Retired,True,True,False,False,,20
+2025,Monaco,1,4,Lando Norris,McLaren Mercedes,1,78,1:40:33.843,25,Yes,1:13.221,,Race time,0.0,0,6033.843,6033.843,1,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Monaco,2,16,Charles Leclerc,Ferrari,2,78,+3.131,18,No,1:14.055,,Gap,3.131,0,6033.843,6036.974,2,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Monaco,3,81,Oscar Piastri,McLaren Mercedes,3,78,+3.658,15,No,1:13.745,,Gap,3.658,0,6033.843,6037.501,3,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Monaco,4,1,Max Verstappen,Red Bull Racing Honda RBPT,4,78,+20.572,12,No,1:14.230,,Gap,20.572,0,6033.843,6054.415,4,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Monaco,5,44,Lewis Hamilton,Ferrari,7,78,+51.387,10,No,1:14.090,,Gap,51.387,0,6033.843,6085.23,5,True,"Finished, lead lap",True,False,True,True,2,20
+2025,Monaco,6,6,Isack Hadjar,Racing Bulls Honda RBPT,5,77,+1 lap,8,No,1:15.981,,Laps behind,,1,6033.843,,6,True,"Finished, lapped",True,False,True,True,-1,20
+2025,Monaco,7,31,Esteban Ocon,Haas Ferrari,8,77,+1 lap,6,No,1:15.157,,Laps behind,,1,6033.843,,7,True,"Finished, lapped",True,False,True,True,1,20
+2025,Monaco,8,30,Liam Lawson,Racing Bulls Honda RBPT,9,77,+1 lap,4,No,1:15.321,,Laps behind,,1,6033.843,,8,True,"Finished, lapped",True,False,True,True,1,20
+2025,Monaco,9,23,Alexander Albon,Williams Mercedes,10,76,+2 laps,2,No,1:14.597,,Laps behind,,2,6033.843,,9,True,"Finished, lapped",True,False,True,True,1,20
+2025,Monaco,10,55,Carlos Sainz,Williams Mercedes,11,76,+2 laps,1,No,1:13.988,,Laps behind,,2,6033.843,,10,True,"Finished, lapped",True,False,True,True,1,20
+2025,Monaco,11,63,George Russell,Mercedes,14,76,+2 laps,0,No,1:13.405,,Laps behind,,2,6033.843,,11,True,"Finished, lapped",True,False,True,False,3,20
+2025,Monaco,12,87,Oliver Bearman,Haas Ferrari,20,76,+2 laps,0,No,1:14.855,,Laps behind,,2,6033.843,,12,True,"Finished, lapped",True,False,True,False,8,20
+2025,Monaco,13,43,Franco Colapinto,Alpine Renault,18,76,+2 laps,0,No,1:15.298,,Laps behind,,2,6033.843,,13,True,"Finished, lapped",True,False,True,False,5,20
+2025,Monaco,14,5,Gabriel Bortoleto,Kick Sauber Ferrari,16,76,+2 laps,0,No,1:14.884,,Laps behind,,2,6033.843,,14,True,"Finished, lapped",True,False,True,False,2,20
+2025,Monaco,15,18,Lance Stroll,Aston Martin Aramco Mercedes,19,76,+2 laps,0,No,1:14.877,,Laps behind,,2,6033.843,,15,True,"Finished, lapped",True,False,True,False,4,20
+2025,Monaco,16,27,Nico Hulkenberg,Kick Sauber Ferrari,13,76,+2 laps,0,No,1:15.223,,Laps behind,,2,6033.843,,16,True,"Finished, lapped",True,False,True,False,-3,20
+2025,Monaco,17,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,12,76,+2 laps,0,No,1:14.913,,Laps behind,,2,6033.843,,17,True,"Finished, lapped",True,False,True,False,-5,20
+2025,Monaco,18,12,Kimi Antonelli,Mercedes,15,75,+3 laps,0,No,1:13.518,,Laps behind,,3,6033.843,,18,True,"Finished, lapped",True,False,True,False,-3,20
+2025,Monaco,NC,14,Fernando Alonso,Aston Martin Aramco Mercedes,6,36,DNF,0,No,1:15.593,,DNF,,,6033.843,,,False,Retired,True,True,False,False,,20
+2025,Monaco,NC,10,Pierre Gasly,Alpine Renault,17,7,DNF,0,No,1:18.054,,DNF,,,6033.843,,,False,Retired,True,True,False,False,,20
+2025,Spain,1,81,Oscar Piastri,McLaren Mercedes,1,66,1:32:57.375,25,Yes,1:15.743,,Race time,0.0,0,5577.375,5577.375,1,True,"Finished, lead lap",True,False,True,True,0,19
+2025,Spain,2,4,Lando Norris,McLaren Mercedes,2,66,+2.471,18,No,1:16.187,,Gap,2.471,0,5577.375,5579.846,2,True,"Finished, lead lap",True,False,True,True,0,19
+2025,Spain,3,16,Charles Leclerc,Ferrari,7,66,+10.455,15,No,1:17.259,,Gap,10.455,0,5577.375,5587.83,3,True,"Finished, lead lap",True,False,True,True,4,19
+2025,Spain,4,63,George Russell,Mercedes,4,66,+11.359,12,No,1:17.244,,Gap,11.359,0,5577.375,5588.734,4,True,"Finished, lead lap",True,False,True,True,0,19
+2025,Spain,5,27,Nico Hulkenberg,Kick Sauber Ferrari,15,66,+13.648,10,No,1:17.575,,Gap,13.648,0,5577.375,5591.023,5,True,"Finished, lead lap",True,False,True,True,10,19
+2025,Spain,6,44,Lewis Hamilton,Ferrari,5,66,+15.508,8,No,1:17.706,,Gap,15.508,0,5577.375,5592.883,6,True,"Finished, lead lap",True,False,True,True,-1,19
+2025,Spain,7,6,Isack Hadjar,Racing Bulls Honda RBPT,9,66,+16.022,6,No,1:17.770,,Gap,16.022,0,5577.375,5593.397,7,True,"Finished, lead lap",True,False,True,True,2,19
+2025,Spain,8,10,Pierre Gasly,Alpine Renault,8,66,+17.882,4,No,1:17.896,,Gap,17.882,0,5577.375,5595.257,8,True,"Finished, lead lap",True,False,True,True,0,19
+2025,Spain,9,14,Fernando Alonso,Aston Martin Aramco Mercedes,10,66,+21.564,2,No,1:18.128,,Gap,21.564,0,5577.375,5598.939,9,True,"Finished, lead lap",True,False,True,True,1,19
+2025,Spain,10,1,Max Verstappen,Red Bull Racing Honda RBPT,3,66,+21.826,1,No,1:17.019,,Gap,21.826,0,5577.375,5599.201,10,True,"Finished, lead lap",True,False,True,True,-7,19
+2025,Spain,11,30,Liam Lawson,Racing Bulls Honda RBPT,13,66,+25.532,0,No,1:19.424,,Gap,25.532,0,5577.375,5602.907,11,True,"Finished, lead lap",True,False,True,False,2,19
+2025,Spain,12,5,Gabriel Bortoleto,Kick Sauber Ferrari,12,66,+25.996,0,No,1:18.297,,Gap,25.996,0,5577.375,5603.371,12,True,"Finished, lead lap",True,False,True,False,0,19
+2025,Spain,13,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,19,66,+28.822,0,No,1:17.998,,Gap,28.822,0,5577.375,5606.197,13,True,"Finished, lead lap",True,False,True,False,6,19
+2025,Spain,14,55,Carlos Sainz,Williams Mercedes,17,66,+29.309,0,No,1:19.317,,Gap,29.309,0,5577.375,5606.684,14,True,"Finished, lead lap",True,False,True,False,3,19
+2025,Spain,15,43,Franco Colapinto,Alpine Renault,18,66,+31.381,0,No,1:18.353,,Gap,31.381,0,5577.375,5608.756,15,True,"Finished, lead lap",True,False,True,False,3,19
+2025,Spain,16,31,Esteban Ocon,Haas Ferrari,16,66,+32.197,0,No,1:18.624,,Gap,32.197,0,5577.375,5609.572,16,True,"Finished, lead lap",True,False,True,False,0,19
+2025,Spain,17,87,Oliver Bearman,Haas Ferrari,14,66,+37.065,0,No,1:18.907,,Gap,37.065,0,5577.375,5614.44,17,True,"Finished, lead lap",True,False,True,False,-3,19
+2025,Spain,NC,12,Kimi Antonelli,Mercedes,6,53,DNF,0,No,1:18.255,,DNF,,,5577.375,,,False,Retired,True,True,False,False,,19
+2025,Spain,NC,23,Alexander Albon,Williams Mercedes,11,27,DNF,0,No,1:20.508,,DNF,,,5577.375,,,False,Retired,True,True,False,False,,19
+2025,Canada,1,63,George Russell,Mercedes,1,70,1:31:52.688,25,Yes,1:14.119,,Race time,0.0,0,5512.688,5512.688,1,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Canada,2,1,Max Verstappen,Red Bull Racing Honda RBPT,2,70,+0.228,18,No,1:14.287,,Gap,0.228,0,5512.688,5512.916,2,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Canada,3,12,Kimi Antonelli,Mercedes,4,70,+1.014,15,No,1:14.455,,Gap,1.014,0,5512.688,5513.702,3,True,"Finished, lead lap",True,False,True,True,1,20
+2025,Canada,4,81,Oscar Piastri,McLaren Mercedes,3,70,+2.109,12,No,1:14.255,,Gap,2.109,0,5512.688,5514.797,4,True,"Finished, lead lap",True,False,True,True,-1,20
+2025,Canada,5,16,Charles Leclerc,Ferrari,8,70,+3.442,10,No,1:14.261,,Gap,3.442,0,5512.688,5516.13,5,True,"Finished, lead lap",True,False,True,True,3,20
+2025,Canada,6,44,Lewis Hamilton,Ferrari,5,70,+10.713,8,No,1:14.805,,Gap,10.713,0,5512.688,5523.401,6,True,"Finished, lead lap",True,False,True,True,-1,20
+2025,Canada,7,14,Fernando Alonso,Aston Martin Aramco Mercedes,6,70,+10.972,6,No,1:15.024,,Gap,10.972,0,5512.688,5523.66,7,True,"Finished, lead lap",True,False,True,True,-1,20
+2025,Canada,8,27,Nico Hulkenberg,Kick Sauber Ferrari,11,70,+15.364,4,No,1:15.372,,Gap,15.364,0,5512.688,5528.052,8,True,"Finished, lead lap",True,False,True,True,3,20
+2025,Canada,9,31,Esteban Ocon,Haas Ferrari,14,69,+1 lap,2,No,1:14.593,,Laps behind,,1,5512.688,,9,True,"Finished, lapped",True,False,True,True,5,20
+2025,Canada,10,55,Carlos Sainz,Williams Mercedes,16,69,+1 lap,1,No,1:14.389,,Laps behind,,1,5512.688,,10,True,"Finished, lapped",True,False,True,True,6,20
+2025,Canada,11,87,Oliver Bearman,Haas Ferrari,13,69,+1 lap,0,No,1:15.397,,Laps behind,,1,5512.688,,11,True,"Finished, lapped",True,False,True,False,2,20
+2025,Canada,12,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,18,69,+1 lap,0,No,1:15.358,,Laps behind,,1,5512.688,,12,True,"Finished, lapped",True,False,True,False,6,20
+2025,Canada,13,43,Franco Colapinto,Alpine Renault,10,69,+1 lap,0,No,1:16.076,,Laps behind,,1,5512.688,,13,True,"Finished, lapped",True,False,True,False,-3,20
+2025,Canada,14,5,Gabriel Bortoleto,Kick Sauber Ferrari,15,69,+1 lap,0,No,1:15.414,,Laps behind,,1,5512.688,,14,True,"Finished, lapped",True,False,True,False,1,20
+2025,Canada,15,10,Pierre Gasly,Alpine Renault,20,69,+1 lap,0,No,1:14.993,,Laps behind,,1,5512.688,,15,True,"Finished, lapped",True,False,True,False,5,20
+2025,Canada,16,6,Isack Hadjar,Racing Bulls Honda RBPT,12,69,+1 lap,0,No,1:16.292,,Laps behind,,1,5512.688,,16,True,"Finished, lapped",True,False,True,False,-4,20
+2025,Canada,17,18,Lance Stroll,Aston Martin Aramco Mercedes,17,69,+1 lap,0,No,1:14.902,,Laps behind,,1,5512.688,,17,True,"Finished, lapped",True,False,True,False,0,20
+2025,Canada,18,4,Lando Norris,McLaren Mercedes,7,66,DNF,0,No,1.14:229,,DNF,,,5512.688,,18,True,"Retired, classified",True,True,False,False,-11,20
+2025,Canada,NC,30,Liam Lawson,Racing Bulls Honda RBPT,19,53,DNF,0,No,1:16.320,,DNF,,,5512.688,,,False,Retired,True,True,False,False,,20
+2025,Canada,NC,23,Alexander Albon,Williams Mercedes,9,46,DNF,0,No,1:16.197,,DNF,,,5512.688,,,False,Retired,True,True,False,False,,20
+2025,Austria,1,4,Lando Norris,McLaren Mercedes,1,70,1:23:47.693,25,No,1:08.272,,Race time,0.0,0,5027.693,5027.693,1,True,"Finished, lead lap",True,False,True,True,0,19
+2025,Austria,2,81,Oscar Piastri,McLaren Mercedes,3,70,+2.695,18,Yes,1:07.924,,Gap,2.695,0,5027.693,5030.388,2,True,"Finished, lead lap",True,False,True,True,1,19
+2025,Austria,3,16,Charles Leclerc,Ferrari,2,70,+19.820,15,No,1:08.765,,Gap,19.82,0,5027.693,5047.513,3,True,"Finished, lead lap",True,False,True,True,-1,19
+2025,Austria,4,44,Lewis Hamilton,Ferrari,4,70,+29.020,12,No,1:08.628,,Gap,29.02,0,5027.693,5056.713,4,True,"Finished, lead lap",True,False,True,True,0,19
+2025,Austria,5,63,George Russell,Mercedes,5,70,+62.396,10,No,1:09.372,,Gap,62.396,0,5027.693,5090.089,5,True,"Finished, lead lap",True,False,True,True,0,19
+2025,Austria,6,30,Liam Lawson,Racing Bulls Honda RBPT,6,70,+67.754,8,No,1:09.977,,Gap,67.754,0,5027.693,5095.447,6,True,"Finished, lead lap",True,False,True,True,0,19
+2025,Austria,7,14,Fernando Alonso,Aston Martin Aramco Mercedes,11,69,+1 lap,6,No,1:09.935,,Laps behind,,1,5027.693,,7,True,"Finished, lapped",True,False,True,True,4,19
+2025,Austria,8,5,Gabriel Bortoleto,Kick Sauber Ferrari,8,69,+1 lap,4,No,1:09.247,,Laps behind,,1,5027.693,,8,True,"Finished, lapped",True,False,True,True,0,19
+2025,Austria,9,27,Nico Hulkenberg,Kick Sauber Ferrari,20,69,+1 lap,2,No,1:09.459,,Laps behind,,1,5027.693,,9,True,"Finished, lapped",True,False,True,True,11,19
+2025,Austria,10,31,Esteban Ocon,Haas Ferrari,17,69,+1 lap,1,No,1:09.550,,Laps behind,,1,5027.693,,10,True,"Finished, lapped",True,False,True,True,7,19
+2025,Austria,11,87,Oliver Bearman,Haas Ferrari,15,69,+1 lap,0,No,1:09.960,,Laps behind,,1,5027.693,,11,True,"Finished, lapped",True,False,True,False,4,19
+2025,Austria,12,6,Isack Hadjar,Racing Bulls Honda RBPT,13,69,+1 lap,0,No,1:10.204,,Laps behind,,1,5027.693,,12,True,"Finished, lapped",True,False,True,False,1,19
+2025,Austria,13,10,Pierre Gasly,Alpine Renault,10,69,+1 lap,0,No,1:10.151,,Laps behind,,1,5027.693,,13,True,"Finished, lapped",True,False,True,False,-3,19
+2025,Austria,14,18,Lance Stroll,Aston Martin Aramco Mercedes,16,69,+1 lap,0,No,1:09.214,,Laps behind,,1,5027.693,,14,True,"Finished, lapped",True,False,True,False,2,19
+2025,Austria,15,43,Franco Colapinto,Alpine Renault,14,69,+1 lap,0,No,1:09.621,,Laps behind,,1,5027.693,,15,True,"Finished, lapped",True,False,True,False,-1,19
+2025,Austria,16,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,18,68,+2 laps,0,No,1:09.802,,Laps behind,,2,5027.693,,16,True,"Finished, lapped",True,False,True,False,2,19
+2025,Austria,NC,23,Alexander Albon,Williams Mercedes,12,15,DNF,0,No,1:10.641,,DNF,,,5027.693,,,False,Retired,True,True,False,False,,19
+2025,Austria,NC,1,Max Verstappen,Red Bull Racing Honda RBPT,7,0,DNF,0,No,,,DNF,,,5027.693,,,False,Retired,True,True,False,False,,19
+2025,Austria,NC,12,Kimi Antonelli,Mercedes,9,0,DNF,0,No,,,DNF,,,5027.693,,,False,Retired,True,True,False,False,,19
+2025,Austria,NC,55,Carlos Sainz,Williams Mercedes,19,0,DNS,0,No,,,DNS,,,5027.693,,,False,Did not start,False,False,False,False,,19
+2025,Great Britain,1,4,Lando Norris,McLaren Mercedes,3,52,1:37:15.735,25,No,1:29.734,,Race time,0.0,0,5835.735,5835.735,1,True,"Finished, lead lap",True,False,True,True,2,19
+2025,Great Britain,2,81,Oscar Piastri,McLaren Mercedes,2,52,+6.812,18,Yes,1:29.337,,Gap,6.812,0,5835.735,5842.547,2,True,"Finished, lead lap",True,False,True,True,0,19
+2025,Great Britain,3,27,Nico Hulkenberg,Kick Sauber Ferrari,19,52,+34.742,15,No,1:30.933,,Gap,34.742,0,5835.735,5870.477,3,True,"Finished, lead lap",True,False,True,True,16,19
+2025,Great Britain,4,44,Lewis Hamilton,Ferrari,5,52,+39.812,12,No,1:30.016,,Gap,39.812,0,5835.735,5875.547,4,True,"Finished, lead lap",True,False,True,True,1,19
+2025,Great Britain,5,1,Max Verstappen,Red Bull Racing Honda RBPT,1,52,+56.781,10,No,1:30.179,,Gap,56.781,0,5835.735,5892.516,5,True,"Finished, lead lap",True,False,True,True,-4,19
+2025,Great Britain,6,10,Pierre Gasly,Alpine Renault,8,52,+59.857,8,No,1:30.751,,Gap,59.857,0,5835.735,5895.592,6,True,"Finished, lead lap",True,False,True,True,2,19
+2025,Great Britain,7,18,Lance Stroll,Aston Martin Aramco Mercedes,17,52,+60.603,6,No,1:32.088,,Gap,60.603,0,5835.735,5896.338,7,True,"Finished, lead lap",True,False,True,True,10,19
+2025,Great Britain,8,23,Alexander Albon,Williams Mercedes,13,52,+64.135,4,No,1:30.047,,Gap,64.135,0,5835.735,5899.87,8,True,"Finished, lead lap",True,False,True,True,5,19
+2025,Great Britain,9,14,Fernando Alonso,Aston Martin Aramco Mercedes,7,52,+65.868,2,No,1:30.353,,Gap,65.868,0,5835.735,5901.603,9,True,"Finished, lead lap",True,False,True,True,-2,19
+2025,Great Britain,10,63,George Russell,Mercedes,4,52,+70.674,1,No,1:30.869,,Gap,70.674,0,5835.735,5906.409,10,True,"Finished, lead lap",True,False,True,True,-6,19
+2025,Great Britain,11,87,Oliver Bearman,Haas Ferrari,18,52,+72.095,0,No,1:30.921,,Gap,72.095,0,5835.735,5907.83,11,True,"Finished, lead lap",True,False,True,False,7,19
+2025,Great Britain,12,55,Carlos Sainz,Williams Mercedes,9,52,+76.592,0,No,1:30.645,,Gap,76.592,0,5835.735,5912.327,12,True,"Finished, lead lap",True,False,True,False,-3,19
+2025,Great Britain,13,31,Esteban Ocon,Haas Ferrari,14,52,+77.301,0,No,1:30.818,,Gap,77.301,0,5835.735,5913.036,13,True,"Finished, lead lap",True,False,True,False,1,19
+2025,Great Britain,14,16,Charles Leclerc,Ferrari,6,52,+84.477,0,No,1:30.819,,Gap,84.477,0,5835.735,5920.212,14,True,"Finished, lead lap",True,False,True,False,-8,19
+2025,Great Britain,15,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,11,51,+1 lap,0,No,1:30.873,,Laps behind,,1,5835.735,,15,True,"Finished, lapped",True,False,True,False,-4,19
+2025,Great Britain,NC,12,Kimi Antonelli,Mercedes,10,23,DNF,0,No,1:45.576,,DNF,,,5835.735,,,False,Retired,True,True,False,False,,19
+2025,Great Britain,NC,6,Isack Hadjar,Racing Bulls Honda RBPT,12,17,DNF,0,No,1:41.705,,DNF,,,5835.735,,,False,Retired,True,True,False,False,,19
+2025,Great Britain,NC,5,Gabriel Bortoleto,Kick Sauber Ferrari,16,3,DNF,0,No,2:16.121,,DNF,,,5835.735,,,False,Retired,True,True,False,False,,19
+2025,Great Britain,NC,30,Liam Lawson,Racing Bulls Honda RBPT,15,0,DNF,0,No,,,DNF,,,5835.735,,,False,Retired,True,True,False,False,,19
+2025,Great Britain,NC,43,Franco Colapinto,Alpine Renault,20,0,DNS,0,No,,,DNS,,,5835.735,,,False,Did not start,False,False,False,False,,19
+2025,Belgium,1,81,Oscar Piastri,McLaren Mercedes,2,44,1:25:22.601,25,No,1:45.706,,Race time,0.0,0,5122.601,5122.601,1,True,"Finished, lead lap",True,False,True,True,1,20
+2025,Belgium,2,4,Lando Norris,McLaren Mercedes,1,44,+3.415,18,No,1:45.257,,Gap,3.415,0,5122.601,5126.016,2,True,"Finished, lead lap",True,False,True,True,-1,20
+2025,Belgium,3,16,Charles Leclerc,Ferrari,3,44,+20.185,15,No,1:46.174,,Gap,20.185,0,5122.601,5142.786,3,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Belgium,4,1,Max Verstappen,Red Bull Racing Honda RBPT,4,44,+21.731,12,No,1:46.096,,Gap,21.731,0,5122.601,5144.332,4,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Belgium,5,63,George Russell,Mercedes,6,44,+34.863,10,No,1:46.566,,Gap,34.863,0,5122.601,5157.464,5,True,"Finished, lead lap",True,False,True,True,1,20
+2025,Belgium,6,23,Alexander Albon,Williams Mercedes,5,44,+39.926,8,No,1:46.813,,Gap,39.926,0,5122.601,5162.527,6,True,"Finished, lead lap",True,False,True,True,-1,20
+2025,Belgium,7,44,Lewis Hamilton,Ferrari,18,44,+40.679,6,No,1:46.534,,Gap,40.679,0,5122.601,5163.28,7,True,"Finished, lead lap",True,False,True,True,11,20
+2025,Belgium,8,30,Liam Lawson,Racing Bulls Honda RBPT,9,44,+52.033,4,No,1:46.649,,Gap,52.033,0,5122.601,5174.634,8,True,"Finished, lead lap",True,False,True,True,1,20
+2025,Belgium,9,5,Gabriel Bortoleto,Kick Sauber Ferrari,10,44,+56.434,2,No,1:46.966,,Gap,56.434,0,5122.601,5179.035,9,True,"Finished, lead lap",True,False,True,True,1,20
+2025,Belgium,10,10,Pierre Gasly,Alpine Renault,13,44,+72.714,1,No,1:47.177,,Gap,72.714,0,5122.601,5195.315,10,True,"Finished, lead lap",True,False,True,True,3,20
+2025,Belgium,11,87,Oliver Bearman,Haas Ferrari,12,44,+73.145,0,No,1:46.709,,Gap,73.145,0,5122.601,5195.746,11,True,"Finished, lead lap",True,False,True,False,1,20
+2025,Belgium,12,27,Nico Hulkenberg,Kick Sauber Ferrari,14,44,+73.628,0,No,1:45.068,,Gap,73.628,0,5122.601,5196.229,12,True,"Finished, lead lap",True,False,True,False,2,20
+2025,Belgium,13,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,7,44,+75.395,0,No,1:47.241,,Gap,75.395,0,5122.601,5197.996,13,True,"Finished, lead lap",True,False,True,False,-6,20
+2025,Belgium,14,18,Lance Stroll,Aston Martin Aramco Mercedes,16,44,+79.831,0,No,1:47.212,,Gap,79.831,0,5122.601,5202.432,14,True,"Finished, lead lap",True,False,True,False,2,20
+2025,Belgium,15,31,Esteban Ocon,Haas Ferrari,11,44,+86.063,0,No,1:46.744,,Gap,86.063,0,5122.601,5208.664,15,True,"Finished, lead lap",True,False,True,False,-4,20
+2025,Belgium,16,12,Kimi Antonelli,Mercedes,19,44,+86.721,0,Yes,1:44.861,,Gap,86.721,0,5122.601,5209.322,16,True,"Finished, lead lap",True,False,True,False,3,20
+2025,Belgium,17,14,Fernando Alonso,Aston Martin Aramco Mercedes,20,44,+87.924,0,No,1:45.849,,Gap,87.924,0,5122.601,5210.525,17,True,"Finished, lead lap",True,False,True,False,3,20
+2025,Belgium,18,55,Carlos Sainz,Williams Mercedes,17,44,+92.024,0,No,1:46.073,,Gap,92.024,0,5122.601,5214.625,18,True,"Finished, lead lap",True,False,True,False,-1,20
+2025,Belgium,19,43,Franco Colapinto,Alpine Renault,15,44,+95.250,0,No,1:46.104,,Gap,95.25,0,5122.601,5217.851,19,True,"Finished, lead lap",True,False,True,False,-4,20
+2025,Belgium,20,6,Isack Hadjar,Racing Bulls Honda RBPT,8,43,+1 lap,0,No,1:47.667,,Laps behind,,1,5122.601,,20,True,"Finished, lapped",True,False,True,False,-12,20
+2025,Hungary,1,4,Lando Norris,McLaren Mercedes,3,70,1:35:21.231,25,No,1:19.918,,Race time,0.0,0,5721.231,5721.231,1,True,"Finished, lead lap",True,False,True,True,2,20
+2025,Hungary,2,81,Oscar Piastri,McLaren Mercedes,2,70,+0.698,18,No,1:19.412,,Gap,0.698,0,5721.231,5721.929,2,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Hungary,3,63,George Russell,Mercedes,4,70,+21.916,15,Yes,1:19.409,,Gap,21.916,0,5721.231,5743.147,3,True,"Finished, lead lap",True,False,True,True,1,20
+2025,Hungary,4,16,Charles Leclerc,Ferrari,1,70,+42.560,12,No,1:20.440,,Gap,42.56,0,5721.231,5763.791,4,True,"Finished, lead lap",True,False,True,True,-3,20
+2025,Hungary,5,14,Fernando Alonso,Aston Martin Aramco Mercedes,5,70,+59.040,10,No,1:20.113,,Gap,59.04,0,5721.231,5780.271,5,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Hungary,6,5,Gabriel Bortoleto,Kick Sauber Ferrari,7,70,+66.169,8,No,1:20.705,,Gap,66.169,0,5721.231,5787.4,6,True,"Finished, lead lap",True,False,True,True,1,20
+2025,Hungary,7,18,Lance Stroll,Aston Martin Aramco Mercedes,6,70,+68.174,6,No,1:20.708,,Gap,68.174,0,5721.231,5789.405,7,True,"Finished, lead lap",True,False,True,True,-1,20
+2025,Hungary,8,30,Liam Lawson,Racing Bulls Honda RBPT,9,70,+69.451,4,No,1:20.457,,Gap,69.451,0,5721.231,5790.682,8,True,"Finished, lead lap",True,False,True,True,1,20
+2025,Hungary,9,1,Max Verstappen,Red Bull Racing Honda RBPT,8,70,+72.645,2,No,1:19.576,,Gap,72.645,0,5721.231,5793.876,9,True,"Finished, lead lap",True,False,True,True,-1,20
+2025,Hungary,10,12,Kimi Antonelli,Mercedes,15,69,+1 lap,1,No,1:20.745,,Laps behind,,1,5721.231,,10,True,"Finished, lapped",True,False,True,True,5,20
+2025,Hungary,11,6,Isack Hadjar,Racing Bulls Honda RBPT,10,69,+1 lap,0,No,1:20.802,,Laps behind,,1,5721.231,,11,True,"Finished, lapped",True,False,True,False,-1,20
+2025,Hungary,12,44,Lewis Hamilton,Ferrari,12,69,+1 lap,0,No,1:20.022,,Laps behind,,1,5721.231,,12,True,"Finished, lapped",True,False,True,False,0,20
+2025,Hungary,13,27,Nico Hulkenberg,Kick Sauber Ferrari,18,69,+1 lap,0,No,1:20.013,,Laps behind,,1,5721.231,,13,True,"Finished, lapped",True,False,True,False,5,20
+2025,Hungary,14,55,Carlos Sainz,Williams Mercedes,13,69,+1 lap,0,No,1:19.790,,Laps behind,,1,5721.231,,14,True,"Finished, lapped",True,False,True,False,-1,20
+2025,Hungary,15,23,Alexander Albon,Williams Mercedes,19,69,+1 lap,0,No,1:20.779,,Laps behind,,1,5721.231,,15,True,"Finished, lapped",True,False,True,False,4,20
+2025,Hungary,16,31,Esteban Ocon,Haas Ferrari,17,69,+1 lap,0,No,1:21.916,,Laps behind,,1,5721.231,,16,True,"Finished, lapped",True,False,True,False,1,20
+2025,Hungary,17,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,20,69,+1 lap,0,No,1:21.180,,Laps behind,,1,5721.231,,17,True,"Finished, lapped",True,False,True,False,3,20
+2025,Hungary,18,43,Franco Colapinto,Alpine Renault,14,69,+1 lap,0,No,1:20.827,,Laps behind,,1,5721.231,,18,True,"Finished, lapped",True,False,True,False,-4,20
+2025,Hungary,19,10,Pierre Gasly,Alpine Renault,16,69,+1 lap,0,No,1:21.433,,Laps behind,,1,5721.231,,19,True,"Finished, lapped",True,False,True,False,-3,20
+2025,Hungary,NC,87,Oliver Bearman,Haas Ferrari,11,48,DNF,0,No,1:21.989,,DNF,,,5721.231,,,False,Retired,True,True,False,False,,20
+2025,Netherlands,1,81,Oscar Piastri,McLaren Mercedes,1,72,1:38:29.849,25,Yes,1:12.271,,Race time,0.0,0,5909.849,5909.849,1,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Netherlands,2,1,Max Verstappen,Red Bull Racing Honda RBPT,3,72,+1.271,18,No,1:12.921,,Gap,1.271,0,5909.849,5911.12,2,True,"Finished, lead lap",True,False,True,True,1,20
+2025,Netherlands,3,6,Isack Hadjar,Racing Bulls Honda RBPT,4,72,+3.233,15,No,1:13.327,,Gap,3.233,0,5909.849,5913.082,3,True,"Finished, lead lap",True,False,True,True,1,20
+2025,Netherlands,4,63,George Russell,Mercedes,5,72,+5.654,12,No,1:13.728,,Gap,5.654,0,5909.849,5915.503,4,True,"Finished, lead lap",True,False,True,True,1,20
+2025,Netherlands,5,23,Alexander Albon,Williams Mercedes,15,72,+6.327,10,No,1:13.687,,Gap,6.327,0,5909.849,5916.176,5,True,"Finished, lead lap",True,False,True,True,10,20
+2025,Netherlands,6,87,Oliver Bearman,Haas Ferrari,20,72,+9.044,8,No,1:13.950,,Gap,9.044,0,5909.849,5918.893,6,True,"Finished, lead lap",True,False,True,True,14,20
+2025,Netherlands,7,18,Lance Stroll,Aston Martin Aramco Mercedes,19,72,+9.497,6,No,1:13.822,,Gap,9.497,0,5909.849,5919.346,7,True,"Finished, lead lap",True,False,True,True,12,20
+2025,Netherlands,8,14,Fernando Alonso,Aston Martin Aramco Mercedes,10,72,+11.709,4,No,1:13.719,,Gap,11.709,0,5909.849,5921.558,8,True,"Finished, lead lap",True,False,True,True,2,20
+2025,Netherlands,9,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,12,72,+13.597,2,No,1:14.354,,Gap,13.597,0,5909.849,5923.446,9,True,"Finished, lead lap",True,False,True,True,3,20
+2025,Netherlands,10,31,Esteban Ocon,Haas Ferrari,18,72,+14.063,1,No,1:13.986,,Gap,14.063,0,5909.849,5923.912,10,True,"Finished, lead lap",True,False,True,True,8,20
+2025,Netherlands,11,43,Franco Colapinto,Alpine Renault,16,72,+14.511,0,No,1:13.049,,Gap,14.511,0,5909.849,5924.36,11,True,"Finished, lead lap",True,False,True,False,5,20
+2025,Netherlands,12,30,Liam Lawson,Racing Bulls Honda RBPT,8,72,+17.063,0,No,1:13.879,,Gap,17.063,0,5909.849,5926.912,12,True,"Finished, lead lap",True,False,True,False,-4,20
+2025,Netherlands,13,55,Carlos Sainz,Williams Mercedes,9,72,+17.376,0,No,1:13.808,,Gap,17.376,0,5909.849,5927.225,13,True,"Finished, lead lap",True,False,True,False,-4,20
+2025,Netherlands,14,27,Nico Hulkenberg,Kick Sauber Ferrari,17,72,419.725,0,No,1:14.912,,Gap,419.725,0,5909.849,6329.574,14,True,"Finished, lead lap",True,False,True,False,3,20
+2025,Netherlands,15,5,Gabriel Bortoleto,Kick Sauber Ferrari,13,72,+21.565,0,No,1:14.307,,Gap,21.565,0,5909.849,5931.414,15,True,"Finished, lead lap",True,False,True,False,-2,20
+2025,Netherlands,16,12,Kimi Antonelli,Mercedes,11,72,+22.029,0,No,1:13.480,,Gap,22.029,0,5909.849,5931.878,16,True,"Finished, lead lap",True,False,True,False,-5,20
+2025,Netherlands,17,10,Pierre Gasly,Alpine Renault,14,72,+23.629,0,No,1:15.248,,Gap,23.629,0,5909.849,5933.478,17,True,"Finished, lead lap",True,False,True,False,-3,20
+2025,Netherlands,18,4,Lando Norris,McLaren Mercedes,2,64,DNF,0,No,1:12.379,,DNF,,,5909.849,,18,True,"Retired, classified",True,True,False,False,-16,20
+2025,Netherlands,NC,16,Charles Leclerc,Ferrari,6,52,DNF,0,No,1:14.557,,DNF,,,5909.849,,,False,Retired,True,True,False,False,,20
+2025,Netherlands,NC,44,Lewis Hamilton,Ferrari,7,22,DNF,0,No,1:15.684,,DNF,,,5909.849,,,False,Retired,True,True,False,False,,20
+2025,Italy,1,1,Max Verstappen,Red Bull Racing Honda RBPT,1,53,1:13:24.325,25,No,1:21.003,race time typo 1:13.24.325 -> 1:13:24.325,Race time,0.0,0,4404.325,4404.325,1,True,"Finished, lead lap",True,False,True,True,0,19
+2025,Italy,2,4,Lando Norris,McLaren Mercedes,2,53,+19.207,18,Yes,1:20.901,,Gap,19.207,0,4404.325,4423.532,2,True,"Finished, lead lap",True,False,True,True,0,19
+2025,Italy,3,81,Oscar Piastri,McLaren Mercedes,3,53,+21.351,15,No,1:21.245,,Gap,21.351,0,4404.325,4425.676,3,True,"Finished, lead lap",True,False,True,True,0,19
+2025,Italy,4,16,Charles Leclerc,Ferrari,4,53,+25.624,12,No,1:21.294,,Gap,25.624,0,4404.325,4429.949,4,True,"Finished, lead lap",True,False,True,True,0,19
+2025,Italy,5,63,George Russell,Mercedes,5,53,+32.881,10,No,1:21.800,,Gap,32.881,0,4404.325,4437.206,5,True,"Finished, lead lap",True,False,True,True,0,19
+2025,Italy,6,44,Lewis Hamilton,Ferrari,10,53,+37.449,8,No,1:21.546,,Gap,37.449,0,4404.325,4441.774,6,True,"Finished, lead lap",True,False,True,True,4,19
+2025,Italy,7,23,Alexander Albon,Williams Mercedes,14,53,+50.537,6,No,1:21.368,,Gap,50.537,0,4404.325,4454.862,7,True,"Finished, lead lap",True,False,True,True,7,19
+2025,Italy,8,5,Gabriel Bortoleto,Kick Sauber Ferrari,7,53,+58.484,4,No,1:22.139,,Gap,58.484,0,4404.325,4462.809,8,True,"Finished, lead lap",True,False,True,True,-1,19
+2025,Italy,9,12,Kimi Antonelli,Mercedes,6,53,+59.762,2,No,1:21.968,,Gap,59.762,0,4404.325,4464.087,9,True,"Finished, lead lap",True,False,True,True,-3,19
+2025,Italy,10,6,Isack Hadjar,Racing Bulls Honda RBPT,19,53,+63.891,1,No,1:22.133,,Gap,63.891,0,4404.325,4468.216,10,True,"Finished, lead lap",True,False,True,True,9,19
+2025,Italy,11,55,Carlos Sainz,Williams Mercedes,13,53,+64.469,0,No,1:21.740,,Gap,64.469,0,4404.325,4468.794,11,True,"Finished, lead lap",True,False,True,False,2,19
+2025,Italy,12,87,Oliver Bearman,Haas Ferrari,11,53,+79.288,0,No,1:21.820,,Gap,79.288,0,4404.325,4483.613,12,True,"Finished, lead lap",True,False,True,False,-1,19
+2025,Italy,13,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,9,53,+80.701,0,No,1:22.712,,Gap,80.701,0,4404.325,4485.026,13,True,"Finished, lead lap",True,False,True,False,-4,19
+2025,Italy,14,30,Liam Lawson,Racing Bulls Honda RBPT,18,53,+82.351,0,No,1:22.777,,Gap,82.351,0,4404.325,4486.676,14,True,"Finished, lead lap",True,False,True,False,4,19
+2025,Italy,15,31,Esteban Ocon,Haas Ferrari,15,52,+1 lap,0,No,1:22.892,,Laps behind,,1,4404.325,,15,True,"Finished, lapped",True,False,True,False,0,19
+2025,Italy,16,10,Pierre Gasly,Alpine Renault,20,52,+1 lap,0,No,1:22.185,,Laps behind,,1,4404.325,,16,True,"Finished, lapped",True,False,True,False,4,19
+2025,Italy,17,43,Franco Colapinto,Alpine Renault,17,52,+1 lap,0,No,1:22.239,,Laps behind,,1,4404.325,,17,True,"Finished, lapped",True,False,True,False,0,19
+2025,Italy,18,18,Lance Stroll,Aston Martin Aramco Mercedes,16,52,+1 lap,0,No,1:22.164,,Laps behind,,1,4404.325,,18,True,"Finished, lapped",True,False,True,False,-2,19
+2025,Italy,NC,14,Fernando Alonso,Aston Martin Aramco Mercedes,8,24,DNF,0,No,1:23.757,,DNF,,,4404.325,,,False,Retired,True,True,False,False,,19
+2025,Italy,NC,27,Nico Hulkenberg,Kick Sauber Ferrari,12,0,DNS,0,No,,,DNS,,,4404.325,,,False,Did not start,False,False,False,False,,19
+2025,Azerbaijan,1,1,Max Verstappen,Red Bull Racing Honda RBPT,1,51,1:33:26.408,25,Yes,1:43.388,,Race time,0.0,0,5606.408,5606.408,1,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Azerbaijan,2,63,George Russell,Mercedes,5,51,+14.609,18,No,1:43.754,,Gap,14.609,0,5606.408,5621.017,2,True,"Finished, lead lap",True,False,True,True,3,20
+2025,Azerbaijan,3,55,Carlos Sainz,Williams Mercedes,2,51,+19.199,15,No,1:43.972,,Gap,19.199,0,5606.408,5625.607,3,True,"Finished, lead lap",True,False,True,True,-1,20
+2025,Azerbaijan,4,12,Kimi Antonelli,Mercedes,4,51,+21.760,12,No,1:44.091,,Gap,21.76,0,5606.408,5628.168,4,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Azerbaijan,5,30,Liam Lawson,Racing Bulls Honda RBPT,3,51,+33.290,10,No,1:44.531,,Gap,33.29,0,5606.408,5639.698,5,True,"Finished, lead lap",True,False,True,True,-2,20
+2025,Azerbaijan,6,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,6,51,+33.808,8,No,1:44.434,,Gap,33.808,0,5606.408,5640.216,6,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Azerbaijan,7,4,Lando Norris,McLaren Mercedes,7,51,+34.227,6,No,1:44.155,,Gap,34.227,0,5606.408,5640.635,7,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Azerbaijan,8,44,Lewis Hamilton,Ferrari,12,51,+36.310,4,No,1:43.977,,Gap,36.31,0,5606.408,5642.718,8,True,"Finished, lead lap",True,False,True,True,4,20
+2025,Azerbaijan,9,16,Charles Leclerc,Ferrari,10,51,+36.774,2,No,1:44.274,,Gap,36.774,0,5606.408,5643.182,9,True,"Finished, lead lap",True,False,True,True,1,20
+2025,Azerbaijan,10,6,Isack Hadjar,Racing Bulls Honda RBPT,8,51,+38.982,1,No,1:43.884,,Gap,38.982,0,5606.408,5645.39,10,True,"Finished, lead lap",True,False,True,True,-2,20
+2025,Azerbaijan,11,5,Gabriel Bortoleto,Kick Sauber Ferrari,13,51,+67.606,0,No,1:44.930,,Gap,67.606,0,5606.408,5674.014,11,True,"Finished, lead lap",True,False,True,False,2,20
+2025,Azerbaijan,12,87,Oliver Bearman,Haas Ferrari,15,51,+68.262,0,No,1:44.288,,Gap,68.262,0,5606.408,5674.67,12,True,"Finished, lead lap",True,False,True,False,3,20
+2025,Azerbaijan,13,23,Alexander Albon,Williams Mercedes,19,51,+72.870,0,No,1:44.152,,Gap,72.87,0,5606.408,5679.278,13,True,"Finished, lead lap",True,False,True,False,6,20
+2025,Azerbaijan,14,31,Esteban Ocon,Haas Ferrari,20,51,+77.580,0,No,1:45.388,,Gap,77.58,0,5606.408,5683.988,14,True,"Finished, lead lap",True,False,True,False,6,20
+2025,Azerbaijan,15,14,Fernando Alonso,Aston Martin Aramco Mercedes,11,51,+78.707,0,No,1:45.002,,Gap,78.707,0,5606.408,5685.115,15,True,"Finished, lead lap",True,False,True,False,-4,20
+2025,Azerbaijan,16,27,Nico Hulkenberg,Kick Sauber Ferrari,17,51,+80.237,0,No,1:44.370,,Gap,80.237,0,5606.408,5686.645,16,True,"Finished, lead lap",True,False,True,False,1,20
+2025,Azerbaijan,17,18,Lance Stroll,Aston Martin Aramco Mercedes,14,51,+96.392,0,No,1:45.083,,Gap,96.392,0,5606.408,5702.8,17,True,"Finished, lead lap",True,False,True,False,-3,20
+2025,Azerbaijan,18,10,Pierre Gasly,Alpine Renault,18,50,+1 lap,0,No,1:45.492,,Laps behind,,1,5606.408,,18,True,"Finished, lapped",True,False,True,False,0,20
+2025,Azerbaijan,19,43,Franco Colapinto,Alpine Renault,16,50,+1 lap,0,No,1:46.055,,Laps behind,,1,5606.408,,19,True,"Finished, lapped",True,False,True,False,-3,20
+2025,Azerbaijan,NC,81,Oscar Piastri,McLaren Mercedes,9,0,DNF,0,No,,,DNF,,,5606.408,,,False,Retired,True,True,False,False,,20
+2025,Singapore,1,63,George Russell,Mercedes,1,62,1:40:22.367,25,No,1:35.676,,Race time,0.0,0,6022.367,6022.367,1,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Singapore,2,1,Max Verstappen,Red Bull Racing Honda RBPT,2,62,+5.430,18,No,1:35.649,,Gap,5.43,0,6022.367,6027.797,2,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Singapore,3,4,Lando Norris,McLaren Mercedes,5,62,+6.066,15,No,1:35.555,,Gap,6.066,0,6022.367,6028.433,3,True,"Finished, lead lap",True,False,True,True,2,20
+2025,Singapore,4,81,Oscar Piastri,McLaren Mercedes,3,62,+8.146,12,No,1:35.408,,Gap,8.146,0,6022.367,6030.513,4,True,"Finished, lead lap",True,False,True,True,-1,20
+2025,Singapore,5,12,Kimi Antonelli,Mercedes,4,62,+33.681,10,No,1:35.303,,Gap,33.681,0,6022.367,6056.048,5,True,"Finished, lead lap",True,False,True,True,-1,20
+2025,Singapore,6,16,Charles Leclerc,Ferrari,7,62,+45.996,8,No,1:35.983,,Gap,45.996,0,6022.367,6068.363,6,True,"Finished, lead lap",True,False,True,True,1,20
+2025,Singapore,7,14,Fernando Alonso,Aston Martin Aramco Mercedes,10,62,+80.667,6,No,1:35.862,,Gap,80.667,0,6022.367,6103.034,7,True,"Finished, lead lap",True,False,True,True,3,20
+2025,Singapore,8,44,Lewis Hamilton,Ferrari,6,62,+85.251,4,Yes,1:33.808,,Gap,85.251,0,6022.367,6107.618,8,True,"Finished, lead lap",True,False,True,True,-2,20
+2025,Singapore,9,87,Oliver Bearman,Haas Ferrari,9,62,+93.527,2,No,1:36.201,,Gap,93.527,0,6022.367,6115.894,9,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Singapore,10,55,Carlos Sainz,Williams Mercedes,18,62,+1 lap,1,No,1:34.963,,Laps behind,,1,6022.367,,10,True,"Finished, lapped",True,False,True,True,8,20
+2025,Singapore,11,6,Isack Hadjar,Racing Bulls Honda RBPT,8,61,+1 lap,0,No,1:36.938,,Laps behind,,1,6022.367,,11,True,"Finished, lapped",True,False,True,False,-3,20
+2025,Singapore,12,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,13,61,+1 lap,0,No,1:36.831,,Laps behind,,1,6022.367,,12,True,"Finished, lapped",True,False,True,False,1,20
+2025,Singapore,13,18,Lance Stroll,Aston Martin Aramco Mercedes,15,61,+1 lap,0,No,1:35.851,,Laps behind,,1,6022.367,,13,True,"Finished, lapped",True,False,True,False,2,20
+2025,Singapore,14,23,Alexander Albon,Williams Mercedes,20,61,+1 lap,0,No,1:35.648,,Laps behind,,1,6022.367,,14,True,"Finished, lapped",True,False,True,False,6,20
+2025,Singapore,15,30,Liam Lawson,Racing Bulls Honda RBPT,12,61,+1 lap,0,No,1:35.641,,Laps behind,,1,6022.367,,15,True,"Finished, lapped",True,False,True,False,-3,20
+2025,Singapore,16,43,Franco Colapinto,Alpine Renault,16,61,+1 lap,0,No,1:37.182,,Laps behind,,1,6022.367,,16,True,"Finished, lapped",True,False,True,False,0,20
+2025,Singapore,17,5,Gabriel Bortoleto,Kick Sauber Ferrari,14,61,+1 lap,0,No,1:37.126,,Laps behind,,1,6022.367,,17,True,"Finished, lapped",True,False,True,False,-3,20
+2025,Singapore,18,31,Esteban Ocon,Haas Ferrari,17,61,+1 lap,0,No,1:36.646,,Laps behind,,1,6022.367,,18,True,"Finished, lapped",True,False,True,False,-1,20
+2025,Singapore,19,10,Pierre Gasly,Alpine Renault,19,61,+1 lap,0,No,1:34.573,,Laps behind,,1,6022.367,,19,True,"Finished, lapped",True,False,True,False,0,20
+2025,Singapore,20,27,Nico Hulkenberg,Kick Sauber Ferrari,11,61,+1 lap,0,No,1:35.404,,Laps behind,,1,6022.367,,20,True,"Finished, lapped",True,False,True,False,-9,20
+2025,United States,1,1,Max Verstappen,Red Bull Racing Honda RBPT,1,56,1:34:00.161,25,No,1:37.991,,Race time,0.0,0,5640.161,5640.161,1,True,"Finished, lead lap",True,False,True,True,0,20
+2025,United States,2,4,Lando Norris,McLaren Mercedes,2,56,+7.959,18,No,1:37.620,,Gap,7.959,0,5640.161,5648.12,2,True,"Finished, lead lap",True,False,True,True,0,20
+2025,United States,3,16,Charles Leclerc,Ferrari,3,56,+15.373,15,No,1:38.231,,Gap,15.373,0,5640.161,5655.534,3,True,"Finished, lead lap",True,False,True,True,0,20
+2025,United States,4,44,Lewis Hamilton,Ferrari,5,56,+28.536,12,No,1:38.361,,Gap,28.536,0,5640.161,5668.697,4,True,"Finished, lead lap",True,False,True,True,1,20
+2025,United States,5,81,Oscar Piastri,McLaren Mercedes,6,56,+29.678,10,No,1:38.564,,Gap,29.678,0,5640.161,5669.839,5,True,"Finished, lead lap",True,False,True,True,1,20
+2025,United States,6,63,George Russell,Mercedes,4,56,+33.456,8,No,1:38.224,,Gap,33.456,0,5640.161,5673.617,6,True,"Finished, lead lap",True,False,True,True,-2,20
+2025,United States,7,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,13,56,+52.714,6,No,1:38.803,,Gap,52.714,0,5640.161,5692.875,7,True,"Finished, lead lap",True,False,True,True,6,20
+2025,United States,8,27,Nico Hulkenberg,Kick Sauber Ferrari,11,56,+57.249,4,No,1:38.372,,Gap,57.249,0,5640.161,5697.41,8,True,"Finished, lead lap",True,False,True,True,3,20
+2025,United States,9,87,Oliver Bearman,Haas Ferrari,8,56,+64.722,2,No,1:39.119,,Gap,64.722,0,5640.161,5704.883,9,True,"Finished, lead lap",True,False,True,True,-1,20
+2025,United States,10,14,Fernando Alonso,Aston Martin Aramco Mercedes,10,56,+70.001,1,No,1:38.789,,Gap,70.001,0,5640.161,5710.162,10,True,"Finished, lead lap",True,False,True,True,0,20
+2025,United States,11,30,Liam Lawson,Racing Bulls Honda RBPT,12,56,+73.209,0,No,1:38.983,,Gap,73.209,0,5640.161,5713.37,11,True,"Finished, lead lap",True,False,True,False,1,20
+2025,United States,12,18,Lance Stroll,Aston Martin Aramco Mercedes,19,56,+74.778,0,No,1:39.071,,Gap,74.778,0,5640.161,5714.939,12,True,"Finished, lead lap",True,False,True,False,7,20
+2025,United States,13,12,Kimi Antonelli,Mercedes,7,56,+75.746,0,Yes,1:37.577,,Gap,75.746,0,5640.161,5715.907,13,True,"Finished, lead lap",True,False,True,False,-6,20
+2025,United States,14,23,Alexander Albon,Williams Mercedes,18,56,+80.000,0,No,1:38.328,,Gap,80.0,0,5640.161,5720.161,14,True,"Finished, lead lap",True,False,True,False,4,20
+2025,United States,15,31,Esteban Ocon,Haas Ferrari,17,56,+83.043,0,No,1:39.263,,Gap,83.043,0,5640.161,5723.204,15,True,"Finished, lead lap",True,False,True,False,2,20
+2025,United States,16,6,Isack Hadjar,Racing Bulls Honda RBPT,20,56,+92.807,0,No,1:38.724,,Gap,92.807,0,5640.161,5732.968,16,True,"Finished, lead lap",True,False,True,False,4,20
+2025,United States,17,43,Franco Colapinto,Alpine Renault,15,55,+1 lap,0,No,1:39.173,,Laps behind,,1,5640.161,,17,True,"Finished, lapped",True,False,True,False,-2,20
+2025,United States,18,5,Gabriel Bortoleto,Kick Sauber Ferrari,16,55,+1 lap,0,No,1:38.275,,Laps behind,,1,5640.161,,18,True,"Finished, lapped",True,False,True,False,-2,20
+2025,United States,19,10,Pierre Gasly,Alpine Renault,14,55,+1 lap,0,No,1:39.270,,Laps behind,,1,5640.161,,19,True,"Finished, lapped",True,False,True,False,-5,20
+2025,United States,NC,55,Carlos Sainz,Williams Mercedes,9,5,DNF,0,No,1:40.327,,DNF,,,5640.161,,,False,Retired,True,True,False,False,,20
+2025,Mexico,1,4,Lando Norris,McLaren Mercedes,1,71,1:37:58.574,25,No,1:20.764,,Race time,0.0,0,5878.574,5878.574,1,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Mexico,2,16,Charles Leclerc,Ferrari,2,71,+30.324,18,No,1:21.588,,Gap,30.324,0,5878.574,5908.898,2,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Mexico,3,1,Max Verstappen,Red Bull Racing Honda RBPT,5,71,+31.049,15,No,1:21.108,,Gap,31.049,0,5878.574,5909.623,3,True,"Finished, lead lap",True,False,True,True,2,20
+2025,Mexico,4,87,Oliver Bearman,Haas Ferrari,9,71,+40.955,12,No,1:20.705,,Gap,40.955,0,5878.574,5919.529,4,True,"Finished, lead lap",True,False,True,True,5,20
+2025,Mexico,5,81,Oscar Piastri,McLaren Mercedes,7,71,+42.065,10,No,1:20.422,,Gap,42.065,0,5878.574,5920.639,5,True,"Finished, lead lap",True,False,True,True,2,20
+2025,Mexico,6,12,Kimi Antonelli,Mercedes,6,71,+47.837,8,No,1:20.826,,Gap,47.837,0,5878.574,5926.411,6,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Mexico,7,63,George Russell,Mercedes,4,71,+50.287,6,Yes,1:20.052,,Gap,50.287,0,5878.574,5928.861,7,True,"Finished, lead lap",True,False,True,True,-3,20
+2025,Mexico,8,44,Lewis Hamilton,Ferrari,3,71,+56.446,4,No,1:20.601,,Gap,56.446,0,5878.574,5935.02,8,True,"Finished, lead lap",True,False,True,True,-5,20
+2025,Mexico,9,31,Esteban Ocon,Haas Ferrari,11,71,+75.464,2,No,1:21.869,,Gap,75.464,0,5878.574,5954.038,9,True,"Finished, lead lap",True,False,True,True,2,20
+2025,Mexico,10,5,Gabriel Bortoleto,Kick Sauber Ferrari,16,71,+76.863,1,No,1.21:121,,Gap,76.863,0,5878.574,5955.437,10,True,"Finished, lead lap",True,False,True,True,6,20
+2025,Mexico,11,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,10,71,+79.048,0,No,1:21.486,,Gap,79.048,0,5878.574,5957.622,11,True,"Finished, lead lap",True,False,True,False,-1,20
+2025,Mexico,12,23,Alexander Albon,Williams Mercedes,17,70,+1 lap,0,No,1:20.480,,Laps behind,,1,5878.574,,12,True,"Finished, lapped",True,False,True,False,5,20
+2025,Mexico,13,6,Isack Hadjar,Racing Bulls Honda RBPT,8,70,+1 lap,0,No,1:21.714,,Laps behind,,1,5878.574,,13,True,"Finished, lapped",True,False,True,False,-5,20
+2025,Mexico,14,18,Lance Stroll,Aston Martin Aramco Mercedes,19,70,+1 lap,0,No,1:20.593,,Laps behind,,1,5878.574,,14,True,"Finished, lapped",True,False,True,False,5,20
+2025,Mexico,15,10,Pierre Gasly,Alpine Renault,18,70,+1 lap,0,No,1:22.271,,Laps behind,,1,5878.574,,15,True,"Finished, lapped",True,False,True,False,3,20
+2025,Mexico,16,43,Franco Colapinto,Alpine Renault,20,70,+1 lap,0,No,1:21.342,,Laps behind,,1,5878.574,,16,True,"Finished, lapped",True,False,True,False,4,20
+2025,Mexico,17,55,Carlos Sainz,Williams Mercedes,12,67,DNF,0,No,1:20.098,,DNF,,,5878.574,,17,True,"Retired, classified",True,True,False,False,-5,20
+2025,Mexico,NC,14,Fernando Alonso,Aston Martin Aramco Mercedes,14,34,DNF,0,No,1:21.708,,DNF,,,5878.574,,,False,Retired,True,True,False,False,,20
+2025,Mexico,NC,27,Nico Hulkenberg,Kick Sauber Ferrari,13,25,DNF,0,No,1:23.091,,DNF,,,5878.574,,,False,Retired,True,True,False,False,,20
+2025,Mexico,NC,30,Liam Lawson,Racing Bulls Honda RBPT,15,5,DNF,0,No,1:25.124,,DNF,,,5878.574,,,False,Retired,True,True,False,False,,20
+2025,Brazil,1,4,Lando Norris,McLaren Mercedes,1,71,1:32:01.596,25,No,1:13.040,,Race time,0.0,0,5521.596,5521.596,1,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Brazil,2,12,Kimi Antonelli,Mercedes,2,71,+10.388,18,No,1:13.123,,Gap,10.388,0,5521.596,5531.984,2,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Brazil,3,1,Max Verstappen,Red Bull Racing Honda RBPT,19,71,+10.750,15,No,1:12.447,,Gap,10.75,0,5521.596,5532.346,3,True,"Finished, lead lap",True,False,True,True,16,20
+2025,Brazil,4,63,George Russell,Mercedes,6,71,+15.267,12,No,1:13.097,,Gap,15.267,0,5521.596,5536.863,4,True,"Finished, lead lap",True,False,True,True,2,20
+2025,Brazil,5,81,Oscar Piastri,McLaren Mercedes,4,71,+15.749,10,No,1:12.742,,Gap,15.749,0,5521.596,5537.345,5,True,"Finished, lead lap",True,False,True,True,-1,20
+2025,Brazil,6,87,Oliver Bearman,Haas Ferrari,8,71,+29.630,8,No,1:13.483,,Gap,29.63,0,5521.596,5551.226,6,True,"Finished, lead lap",True,False,True,True,2,20
+2025,Brazil,7,30,Liam Lawson,Racing Bulls Honda RBPT,7,71,+52.642,6,No,1:14.029,,Gap,52.642,0,5521.596,5574.238,7,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Brazil,8,6,Isack Hadjar,Racing Bulls Honda RBPT,5,71,+52.873,4,No,1:13.694,,Gap,52.873,0,5521.596,5574.469,8,True,"Finished, lead lap",True,False,True,True,-3,20
+2025,Brazil,9,27,Nico Hulkenberg,Kick Sauber Ferrari,10,71,+53.324,2,No,1:13.474,grid and laps swapped (71/10 -> 10/71),Gap,53.324,0,5521.596,5574.92,9,True,"Finished, lead lap",True,False,True,True,1,20
+2025,Brazil,10,10,Pierre Gasly,Alpine Renault,9,71,+53.914,1,No,1:13.736,,Gap,53.914,0,5521.596,5575.51,10,True,"Finished, lead lap",True,False,True,True,-1,20
+2025,Brazil,11,23,Alexander Albon,Williams Mercedes,12,71,+54.184,0,Yes,1:12.400,,Gap,54.184,0,5521.596,5575.78,11,True,"Finished, lead lap",True,False,True,False,1,20
+2025,Brazil,12,31,Esteban Ocon,Haas Ferrari,20,71,+54.696,0,No,1:13.481,,Gap,54.696,0,5521.596,5576.292,12,True,"Finished, lead lap",True,False,True,False,8,20
+2025,Brazil,13,55,Carlos Sainz,Williams Mercedes,15,71,+55.420,0,No,1:13.683,,Gap,55.42,0,5521.596,5577.016,13,True,"Finished, lead lap",True,False,True,False,2,20
+2025,Brazil,14,14,Fernando Alonso,Aston Martin Aramco Mercedes,11,71,+55.766,0,No,1:13.312,,Gap,55.766,0,5521.596,5577.362,14,True,"Finished, lead lap",True,False,True,False,-3,20
+2025,Brazil,15,43,Franco Colapinto,Alpine Renault,16,71,+57.777,0,No,1:12.816,,Gap,57.777,0,5521.596,5579.373,15,True,"Finished, lead lap",True,False,True,False,1,20
+2025,Brazil,16,18,Lance Stroll,Aston Martin Aramco Mercedes,14,71,+58.247,0,No,1:13.094,,Gap,58.247,0,5521.596,5579.843,16,True,"Finished, lead lap",True,False,True,False,-2,20
+2025,Brazil,17,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,17,71,+69.176,0,No,1:12.774,,Gap,69.176,0,5521.596,5590.772,17,True,"Finished, lead lap",True,False,True,False,0,20
+2025,Brazil,NC,44,Lewis Hamilton,Ferrari,13,37,DNF,0,No,1:13.844,,DNF,,,5521.596,,,False,Retired,True,True,False,False,,20
+2025,Brazil,NC,16,Charles Leclerc,Ferrari,3,5,DNF,0,No,1:43.560,,DNF,,,5521.596,,,False,Retired,True,True,False,False,,20
+2025,Brazil,NC,5,Gabriel Bortoleto,Kick Sauber Ferrari,18,0,DNF,0,No,,,DNF,,,5521.596,,,False,Retired,True,True,False,False,,20
+2025,Las Vegas,1,1,Max Verstappen,Red Bull Racing Honda RBPT,2,50,1:21:08.429,25,Yes,1:33.365,,Race time,0.0,0,4868.429,4868.429,1,True,"Finished, lead lap",True,False,True,True,1,20
+2025,Las Vegas,2,63,George Russell,Mercedes,4,50,+23.546,18,No,1:34.592,,Gap,23.546,0,4868.429,4891.975,2,True,"Finished, lead lap",True,False,True,True,2,20
+2025,Las Vegas,3,12,Kimi Antonelli,Mercedes,17,50,+30.488,15,No,1:33.998,,Gap,30.488,0,4868.429,4898.917,3,True,"Finished, lead lap",True,False,True,True,14,20
+2025,Las Vegas,4,16,Charles Leclerc,Ferrari,9,50,+30.678,12,No,1:34.304,,Gap,30.678,0,4868.429,4899.107,4,True,"Finished, lead lap",True,False,True,True,5,20
+2025,Las Vegas,5,55,Carlos Sainz,Williams Mercedes,3,50,+34.924,10,No,1:34.496,,Gap,34.924,0,4868.429,4903.353,5,True,"Finished, lead lap",True,False,True,True,-2,20
+2025,Las Vegas,6,6,Isack Hadjar,Racing Bulls Honda RBPT,8,50,+45.257,8,No,1:34.620,,Gap,45.257,0,4868.429,4913.686,6,True,"Finished, lead lap",True,False,True,True,2,20
+2025,Las Vegas,7,27,Nico Hulkenberg,Kick Sauber Ferrari,11,50,+51.134,6,No,1:34.592,,Gap,51.134,0,4868.429,4919.563,7,True,"Finished, lead lap",True,False,True,True,4,20
+2025,Las Vegas,8,44,Lewis Hamilton,Ferrari,19,50,+59.369,4,No,1:34.553,,Gap,59.369,0,4868.429,4927.798,8,True,"Finished, lead lap",True,False,True,True,11,20
+2025,Las Vegas,9,31,Esteban Ocon,Haas Ferrari,13,50,+60.634,2,No,1:34.557,,Gap,60.634,0,4868.429,4929.063,9,True,"Finished, lead lap",True,False,True,True,4,20
+2025,Las Vegas,10,87,Oliver Bearman,Haas Ferrari,14,50,+70.549,1,No,1:34.519,,Gap,70.549,0,4868.429,4938.978,10,True,"Finished, lead lap",True,False,True,True,4,20
+2025,Las Vegas,11,14,Fernando Alonso,Aston Martin Aramco Mercedes,7,50,+85.308,0,No,1:35.629,,Gap,85.308,0,4868.429,4953.737,11,True,"Finished, lead lap",True,False,True,False,-4,20
+2025,Las Vegas,12,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,20,50,+86.974,0,No,1:34.967,,Gap,86.974,0,4868.429,4955.403,12,True,"Finished, lead lap",True,False,True,False,8,20
+2025,Las Vegas,13,10,Pierre Gasly,Alpine Renault,10,50,+91.702,0,No,1:35.674,,Gap,91.702,0,4868.429,4960.131,13,True,"Finished, lead lap",True,False,True,False,-3,20
+2025,Las Vegas,14,30,Liam Lawson,Racing Bulls Honda RBPT,6,49,+1 lap,0,No,1:34.837,,Laps behind,,1,4868.429,,14,True,"Finished, lapped",True,False,True,False,-8,20
+2025,Las Vegas,15,43,Franco Colapinto,Alpine Renault,15,49,+1 lap,0,No,1:35.780,,Laps behind,,1,4868.429,,15,True,"Finished, lapped",True,False,True,False,0,20
+2025,Las Vegas,NC,23,Alexander Albon,Williams Mercedes,16,35,DNF,0,No,1:35.184,,DNF,,,4868.429,,,False,Retired,True,True,False,False,,20
+2025,Las Vegas,NC,5,Gabriel Bortoleto,Kick Sauber Ferrari,18,2,DNF,0,No,,,DNF,,,4868.429,,,False,Retired,True,True,False,False,,20
+2025,Las Vegas,NC,18,Lance Stroll,Aston Martin Aramco Mercedes,12,0,DNF,0,No,,,DNF,,,4868.429,,,False,Retired,True,True,False,False,,20
+2025,Las Vegas,DQ,4,Lando Norris,McLaren Mercedes,1,0,DSQ,0,No,1:33.965,,DSQ,,,4868.429,,,False,Disqualified,True,False,False,False,,20
+2025,Las Vegas,DQ,81,Oscar Piastri,McLaren Mercedes,5,0,DSQ,0,No,1:34.086,,DSQ,,,4868.429,,,False,Disqualified,True,False,False,False,,20
+2025,Qatar,1,1,Max Verstappen,Red Bull Racing Honda RBPT,3,57,1:24:38.241,25,No,1:23.498,,Race time,0.0,0,5078.241,5078.241,1,True,"Finished, lead lap",True,False,True,True,2,20
+2025,Qatar,2,81,Oscar Piastri,McLaren Mercedes,1,57,+7.995,18,Yes,1:22.996,,Gap,7.995,0,5078.241,5086.236,2,True,"Finished, lead lap",True,False,True,True,-1,20
+2025,Qatar,3,55,Carlos Sainz,Williams Mercedes,7,57,+22.665,15,No,1:23.859,,Gap,22.665,0,5078.241,5100.906,3,True,"Finished, lead lap",True,False,True,True,4,20
+2025,Qatar,4,4,Lando Norris,McLaren Mercedes,2,57,+23.315,12,No,1:23.197,,Gap,23.315,0,5078.241,5101.556,4,True,"Finished, lead lap",True,False,True,True,-2,20
+2025,Qatar,5,12,Kimi Antonelli,Mercedes,5,57,+28.317,10,No,1:23.955,,Gap,28.317,0,5078.241,5106.558,5,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Qatar,6,63,George Russell,Mercedes,4,57,+48.599,8,No,1:23.198,,Gap,48.599,0,5078.241,5126.84,6,True,"Finished, lead lap",True,False,True,True,-2,20
+2025,Qatar,7,14,Fernando Alonso,Aston Martin Aramco Mercedes,8,57,+54.045,6,No,1:23.940,,Gap,54.045,0,5078.241,5132.286,7,True,"Finished, lead lap",True,False,True,True,1,20
+2025,Qatar,8,16,Charles Leclerc,Ferrari,10,57,+56.785,4,No,1:24.432,,Gap,56.785,0,5078.241,5135.026,8,True,"Finished, lead lap",True,False,True,True,2,20
+2025,Qatar,9,30,Liam Lawson,Racing Bulls Honda RBPT,12,57,+60.073,2,No,1:23.971,,Gap,60.073,0,5078.241,5138.314,9,True,"Finished, lead lap",True,False,True,True,3,20
+2025,Qatar,10,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,15,57,+61.770,1,No,1:24.139,,Gap,61.77,0,5078.241,5140.011,10,True,"Finished, lead lap",True,False,True,True,5,20
+2025,Qatar,11,23,Alexander Albon,Williams Mercedes,14,57,+66.931,0,No,1:24.261,,Gap,66.931,0,5078.241,5145.172,11,True,"Finished, lead lap",True,False,True,False,3,20
+2025,Qatar,12,44,Lewis Hamilton,Ferrari,17,57,+77.730,0,No,1:24.848,,Gap,77.73,0,5078.241,5155.971,12,True,"Finished, lead lap",True,False,True,False,5,20
+2025,Qatar,13,5,Gabriel Bortoleto,Kick Sauber Ferrari,19,57,+84.812,0,No,1:25.233,,Gap,84.812,0,5078.241,5163.053,13,True,"Finished, lead lap",True,False,True,False,6,20
+2025,Qatar,14,43,Franco Colapinto,Alpine Renault,20,56,+1 lap,0,No,1:25.644,,Laps behind,,1,5078.241,,14,True,"Finished, lapped",True,False,True,False,6,20
+2025,Qatar,15,31,Esteban Ocon,Haas Ferrari,16,56,+1 lap,0,No,1:25.056,,Laps behind,,1,5078.241,,15,True,"Finished, lapped",True,False,True,False,1,20
+2025,Qatar,16,10,Pierre Gasly,Alpine Renault,9,56,+1 lap,0,No,1:25.376,,Laps behind,,1,5078.241,,16,True,"Finished, lapped",True,False,True,False,-7,20
+2025,Qatar,17,18,Lance Stroll,Aston Martin Aramco Mercedes,18,55,DNF,0,No,1:23.484,,DNF,,,5078.241,,17,True,"Retired, classified",True,True,False,False,1,20
+2025,Qatar,18,6,Isack Hadjar,Racing Bulls Honda RBPT,6,55,DNF,0,No,1:24.317,,DNF,,,5078.241,,18,True,"Retired, classified",True,True,False,False,-12,20
+2025,Qatar,NC,87,Oliver Bearman,Haas Ferrari,13,41,DNF,0,No,1:24.930,,DNF,,,5078.241,,,False,Retired,True,True,False,False,,20
+2025,Qatar,NC,27,Nico Hulkenberg,Kick Sauber Ferrari,11,6,DNF,0,No,1:28.139,,DNF,,,5078.241,,,False,Retired,True,True,False,False,,20
+2025,Abu Dhabi,1,1,Max Verstappen,Red Bull Racing Honda RBPT,1,58,1:26:07.469,25,No,1:27.625,,Race time,0.0,0,5167.469,5167.469,1,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Abu Dhabi,2,81,Oscar Piastri,McLaren Mercedes,3,58,+12.594,18,No,1:26.765,,Gap,12.594,0,5167.469,5180.063,2,True,"Finished, lead lap",True,False,True,True,1,20
+2025,Abu Dhabi,3,4,Lando Norris,McLaren Mercedes,2,58,+16.572,15,No,1:26.818,,Gap,16.572,0,5167.469,5184.041,3,True,"Finished, lead lap",True,False,True,True,-1,20
+2025,Abu Dhabi,4,16,Charles Leclerc,Ferrari,5,58,+23.279,12,Yes,1:26.725,,Gap,23.279,0,5167.469,5190.748,4,True,"Finished, lead lap",True,False,True,True,1,20
+2025,Abu Dhabi,5,63,George Russell,Mercedes,4,58,+48.563,10,No,1:28.599,,Gap,48.563,0,5167.469,5216.032,5,True,"Finished, lead lap",True,False,True,True,-1,20
+2025,Abu Dhabi,6,14,Fernando Alonso,Aston Martin Aramco Mercedes,6,58,+67.562,8,No,1:28.279,,Gap,67.562,0,5167.469,5235.031,6,True,"Finished, lead lap",True,False,True,True,0,20
+2025,Abu Dhabi,7,31,Esteban Ocon,Haas Ferrari,8,58,+69.876,6,No,1:28.655,,Gap,69.876,0,5167.469,5237.345,7,True,"Finished, lead lap",True,False,True,True,1,20
+2025,Abu Dhabi,8,44,Lewis Hamilton,Ferrari,16,58,+72.670,4,No,1:28.094,,Gap,72.67,0,5167.469,5240.139,8,True,"Finished, lead lap",True,False,True,True,8,20
+2025,Abu Dhabi,9,27,Nico Hulkenberg,Kick Sauber Ferrari,18,58,+79.014,2,No,1:27.050,,Gap,79.014,0,5167.469,5246.483,9,True,"Finished, lead lap",True,False,True,True,9,20
+2025,Abu Dhabi,10,18,Lance Stroll,Aston Martin Aramco Mercedes,15,58,+79.523,1,No,1:27.626,,Gap,79.523,0,5167.469,5246.992,10,True,"Finished, lead lap",True,False,True,True,5,20
+2025,Abu Dhabi,11,5,Gabriel Bortoleto,Kick Sauber Ferrari,7,58,+81.043,0,No,1:29.114,,Gap,81.043,0,5167.469,5248.512,11,True,"Finished, lead lap",True,False,True,False,-4,20
+2025,Abu Dhabi,12,87,Oliver Bearman,Haas Ferrari,11,58,+81.166,0,No,1:28.976,,Gap,81.166,0,5167.469,5248.635,12,True,"Finished, lead lap",True,False,True,False,-1,20
+2025,Abu Dhabi,13,55,Carlos Sainz,Williams Mercedes,12,58,+82.158,0,No,1:29.052,,Gap,82.158,0,5167.469,5249.627,13,True,"Finished, lead lap",True,False,True,False,-1,20
+2025,Abu Dhabi,14,22,Yuki Tsunoda,Red Bull Racing Honda RBPT,10,58,+83.794,0,No,1:28.557,,Gap,83.794,0,5167.469,5251.263,14,True,"Finished, lead lap",True,False,True,False,-4,20
+2025,Abu Dhabi,15,12,Kimi Antonelli,Mercedes,14,58,+84.399,0,No,1:28.029,,Gap,84.399,0,5167.469,5251.868,15,True,"Finished, lead lap",True,False,True,False,-1,20
+2025,Abu Dhabi,16,23,Alexander Albon,Williams Mercedes,17,58,+90.327,0,No,1:28.367,,Gap,90.327,0,5167.469,5257.796,16,True,"Finished, lead lap",True,False,True,False,1,20
+2025,Abu Dhabi,17,6,Isack Hadjar,Racing Bulls Honda RBPT,9,57,+1 lap,0,No,1:29.375,,Laps behind,,1,5167.469,,17,True,"Finished, lapped",True,False,True,False,-8,20
+2025,Abu Dhabi,18,30,Liam Lawson,Racing Bulls Honda RBPT,13,57,+1 lap,0,No,1:28.886,,Laps behind,,1,5167.469,,18,True,"Finished, lapped",True,False,True,False,-5,20
+2025,Abu Dhabi,19,10,Pierre Gasly,Alpine Renault,19,57,+1 lap,0,No,1:27.767,,Laps behind,,1,5167.469,,19,True,"Finished, lapped",True,False,True,False,0,20
+2025,Abu Dhabi,20,43,Franco Colapinto,Alpine Renault,20,57,+1 lap,0,No,1:27.710,,Laps behind,,1,5167.469,,20,True,"Finished, lapped",True,False,True,False,0,20
+2026,Australia,1,63,George Russell,Mercedes,1,58,1:23:06.801,25,No,1:22.670,,Race time,0.0,0,4986.801,4986.801,1,True,"Finished, lead lap",True,False,True,True,0,20
+2026,Australia,2,12,Kimi Antonelli,Mercedes,2,58,2.974,18,No,1:22.417,,Gap,2.974,0,4986.801,4989.775,2,True,"Finished, lead lap",True,False,True,True,0,20
+2026,Australia,3,16,Charles Leclerc,Ferrari,4,58,15.519,15,No,1:22.579,,Gap,15.519,0,4986.801,5002.32,3,True,"Finished, lead lap",True,False,True,True,1,20
+2026,Australia,4,44,Lewis Hamilton,Ferrari,7,58,16.144,12,No,1:22.423,,Gap,16.144,0,4986.801,5002.945,4,True,"Finished, lead lap",True,False,True,True,3,20
+2026,Australia,5,1,Lando Norris,McLaren,6,58,51.741,10,No,1:22.358,,Gap,51.741,0,4986.801,5038.542,5,True,"Finished, lead lap",True,False,True,True,1,20
+2026,Australia,6,3,Max Verstappen,Red Bull Racing,20,58,54.617,8,Yes,1:22.091,,Gap,54.617,0,4986.801,5041.418,6,True,"Finished, lead lap",True,False,True,True,14,20
+2026,Australia,7,87,Oliver Bearman,Haas,12,57,+1 lap,6,No,1:24.020,,Laps behind,,1,4986.801,,7,True,"Finished, lapped",True,False,True,True,5,20
+2026,Australia,8,41,Arvid Lindblad,Racing Bulls,9,57,+1 lap,4,No,1:24.182,,Laps behind,,1,4986.801,,8,True,"Finished, lapped",True,False,True,True,1,20
+2026,Australia,9,5,Gabriel Bortoleto,Audi,10,57,+1 lap,2,No,1:23.257,,Laps behind,,1,4986.801,,9,True,"Finished, lapped",True,False,True,True,1,20
+2026,Australia,10,10,Pierre Gasly,Alpine,14,57,+1 lap,1,No,1:24.486,,Laps behind,,1,4986.801,,10,True,"Finished, lapped",True,False,True,True,4,20
+2026,Australia,11,31,Esteban Ocon,Haas,13,57,+1 lap,0,No,1:24.424,,Laps behind,,1,4986.801,,11,True,"Finished, lapped",True,False,True,False,2,20
+2026,Australia,12,23,Alexander Albon,Williams,15,57,+1 lap,0,No,1:24.375,,Laps behind,,1,4986.801,,12,True,"Finished, lapped",True,False,True,False,3,20
+2026,Australia,13,30,Liam Lawson,Racing Bulls,8,57,+1 lap,0,No,1:23.783,,Laps behind,,1,4986.801,,13,True,"Finished, lapped",True,False,True,False,-5,20
+2026,Australia,14,43,Franco Colapinto,Alpine,16,56,+2 laps,0,No,1:22.926,,Laps behind,,2,4986.801,,14,True,"Finished, lapped",True,False,True,False,2,20
+2026,Australia,15,55,Carlos Sainz,Williams,21,56,+2 laps,0,No,1:23.590,,Laps behind,,2,4986.801,,15,True,"Finished, lapped",True,False,True,False,6,20
+2026,Australia,16,11,Sergio Perez,Cadillac,18,55,+3 laps,0,No,1:26.070,,Laps behind,,3,4986.801,,16,True,"Finished, lapped",True,False,True,False,2,20
+2026,Australia,NC,18,Lance Stroll,Aston Martin,22,43,+15 laps,0,No,1:25.410,,Laps behind,,15,4986.801,,,False,"Running, not classified",True,False,False,False,,20
+2026,Australia,NC,14,Fernando Alonso,Aston Martin,17,21,DNF,0,No,1:25.713,,DNF,,,4986.801,,,False,Retired,True,True,False,False,,20
+2026,Australia,NC,77,Valtteri Bottas,Cadillac,19,15,DNF,0,No,1:27.364,,DNF,,,4986.801,,,False,Retired,True,True,False,False,,20
+2026,Australia,NC,6,Isack Hadjar,Red Bull Racing,3,10,DNF,0,No,1:25.239,,DNF,,,4986.801,,,False,Retired,True,True,False,False,,20
+2026,Australia,NC,81,Oscar Piastri,McLaren,5,0,DNS,0,No,,,DNS,,,4986.801,,,False,Did not start,False,False,False,False,,20
+2026,Australia,NC,27,Nico Hulkenberg,Audi,11,0,DNS,0,No,,,DNS,,,4986.801,,,False,Did not start,False,False,False,False,,20
+2026,China,1,12,Kimi Antonelli,Mercedes,1,56,1:33:15.607,25,Yes,1:35.275,,Race time,0.0,0,5595.607,5595.607,1,True,"Finished, lead lap",True,False,True,True,0,18
+2026,China,2,63,George Russell,Mercedes,2,56,5.515,18,No,1:35.400,,Gap,5.515,0,5595.607,5601.122,2,True,"Finished, lead lap",True,False,True,True,0,18
+2026,China,3,44,Lewis Hamilton,Ferrari,3,56,25.267,15,No,1:36.092,,Gap,25.267,0,5595.607,5620.874,3,True,"Finished, lead lap",True,False,True,True,0,18
+2026,China,4,16,Charles Leclerc,Ferrari,4,56,28.894,12,No,1:36.011,,Gap,28.894,0,5595.607,5624.501,4,True,"Finished, lead lap",True,False,True,True,0,18
+2026,China,5,87,Oliver Bearman,Haas,10,56,57.268,10,No,1:36.429,,Gap,57.268,0,5595.607,5652.875,5,True,"Finished, lead lap",True,False,True,True,5,18
+2026,China,6,10,Pierre Gasly,Alpine,7,56,59.647,8,No,1:36.505,,Gap,59.647,0,5595.607,5655.254,6,True,"Finished, lead lap",True,False,True,True,1,18
+2026,China,7,30,Liam Lawson,Racing Bulls,14,56,80.588,6,No,1:37.096,,Gap,80.588,0,5595.607,5676.195,7,True,"Finished, lead lap",True,False,True,True,7,18
+2026,China,8,6,Isack Hadjar,Red Bull Racing,9,56,87.247,4,No,1:37.311,,Gap,87.247,0,5595.607,5682.854,8,True,"Finished, lead lap",True,False,True,True,1,18
+2026,China,9,55,Carlos Sainz,Williams,17,55,+1 lap,2,No,1:37.981,,Laps behind,,1,5595.607,,9,True,"Finished, lapped",True,False,True,True,8,18
+2026,China,10,43,Franco Colapinto,Alpine,12,55,+1 lap,1,No,1:36.783,,Laps behind,,1,5595.607,,10,True,"Finished, lapped",True,False,True,True,2,18
+2026,China,11,27,Nico Hulkenberg,Audi,11,55,+1 lap,0,No,1:36.180,,Laps behind,,1,5595.607,,11,True,"Finished, lapped",True,False,True,False,0,18
+2026,China,12,41,Arvid Lindblad,Racing Bulls,15,55,+1 lap,0,No,1:36.099,,Laps behind,,1,5595.607,,12,True,"Finished, lapped",True,False,True,False,3,18
+2026,China,13,77,Valtteri Bottas,Cadillac,19,55,+1 lap,0,No,1:38.393,,Laps behind,,1,5595.607,,13,True,"Finished, lapped",True,False,True,False,6,18
+2026,China,14,31,Esteban Ocon,Haas,13,55,+1 lap,0,No,1:35.964,,Laps behind,,1,5595.607,,14,True,"Finished, lapped",True,False,True,False,-1,18
+2026,China,15,11,Sergio Perez,Cadillac,21,55,+1 lap,0,No,1:38.523,,Laps behind,,1,5595.607,,15,True,"Finished, lapped",True,False,True,False,6,18
+2026,China,NC,3,Max Verstappen,Red Bull Racing,8,45,DNF,0,No,1:37.046,,DNF,,,5595.607,,,False,Retired,True,True,False,False,,18
+2026,China,NC,14,Fernando Alonso,Aston Martin,18,32,DNF,0,No,1:39.721,,DNF,,,5595.607,,,False,Retired,True,True,False,False,,18
+2026,China,NC,18,Lance Stroll,Aston Martin,20,9,DNF,0,No,1:40.883,,DNF,,,5595.607,,,False,Retired,True,True,False,False,,18
+2026,China,NC,81,Oscar Piastri,McLaren,5,0,DNS,0,No,,,DNS,,,5595.607,,,False,Did not start,False,False,False,False,,18
+2026,China,NC,1,Lando Norris,McLaren,6,0,DNS,0,No,,,DNS,,,5595.607,,,False,Did not start,False,False,False,False,,18
+2026,China,NC,5,Gabriel Bortoleto,Audi,16,0,DNS,0,No,,,DNS,,,5595.607,,,False,Did not start,False,False,False,False,,18
+2026,China,NC,23,Alexander Albon,Williams,22,0,DNS,0,No,,,DNS,,,5595.607,,,False,Did not start,False,False,False,False,,18
+2026,Japan,1,12,Kimi Antonelli,Mercedes,1,53,1:28:03.403,25,Yes,1:32.432,,Race time,0.0,0,5283.403,5283.403,1,True,"Finished, lead lap",True,False,True,True,0,22
+2026,Japan,2,81,Oscar Piastri,McLaren,3,53,13.722,18,No,1:32.996,,Gap,13.722,0,5283.403,5297.125,2,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Japan,3,16,Charles Leclerc,Ferrari,4,53,15.27,15,No,1:32.634,,Gap,15.27,0,5283.403,5298.673,3,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Japan,4,63,George Russell,Mercedes,2,53,15.754,12,No,1:32.549,,Gap,15.754,0,5283.403,5299.157,4,True,"Finished, lead lap",True,False,True,True,-2,22
+2026,Japan,5,1,Lando Norris,McLaren,5,53,23.479,10,No,1:33.208,,Gap,23.479,0,5283.403,5306.882,5,True,"Finished, lead lap",True,False,True,True,0,22
+2026,Japan,6,44,Lewis Hamilton,Ferrari,6,53,25.037,8,No,1:32.777,,Gap,25.037,0,5283.403,5308.44,6,True,"Finished, lead lap",True,False,True,True,0,22
+2026,Japan,7,10,Pierre Gasly,Alpine,7,53,32.34,6,No,1:33.691,,Gap,32.34,0,5283.403,5315.743,7,True,"Finished, lead lap",True,False,True,True,0,22
+2026,Japan,8,3,Max Verstappen,Red Bull Racing,11,53,32.677,4,No,1:33.552,,Gap,32.677,0,5283.403,5316.08,8,True,"Finished, lead lap",True,False,True,True,3,22
+2026,Japan,9,30,Liam Lawson,Racing Bulls,14,53,50.18,2,No,1:34.230,,Gap,50.18,0,5283.403,5333.583,9,True,"Finished, lead lap",True,False,True,True,5,22
+2026,Japan,10,31,Esteban Ocon,Haas,12,53,51.216,1,No,1:34.256,,Gap,51.216,0,5283.403,5334.619,10,True,"Finished, lead lap",True,False,True,True,2,22
+2026,Japan,11,27,Nico Hulkenberg,Audi,13,53,52.28,0,No,1:33.732,,Gap,52.28,0,5283.403,5335.683,11,True,"Finished, lead lap",True,False,True,False,2,22
+2026,Japan,12,6,Isack Hadjar,Red Bull Racing,8,53,56.154,0,No,1:33.837,,Gap,56.154,0,5283.403,5339.557,12,True,"Finished, lead lap",True,False,True,False,-4,22
+2026,Japan,13,5,Gabriel Bortoleto,Audi,9,53,59.078,0,No,1:34.164,,Gap,59.078,0,5283.403,5342.481,13,True,"Finished, lead lap",True,False,True,False,-4,22
+2026,Japan,14,41,Arvid Lindblad,Racing Bulls,10,53,59.848,0,No,1:34.314,,Gap,59.848,0,5283.403,5343.251,14,True,"Finished, lead lap",True,False,True,False,-4,22
+2026,Japan,15,55,Carlos Sainz,Williams,16,53,65.008,0,No,1:34.514,,Gap,65.008,0,5283.403,5348.411,15,True,"Finished, lead lap",True,False,True,False,1,22
+2026,Japan,16,43,Franco Colapinto,Alpine,15,53,65.773,0,No,1:34.512,,Gap,65.773,0,5283.403,5349.176,16,True,"Finished, lead lap",True,False,True,False,-1,22
+2026,Japan,17,11,Sergio Perez,Cadillac,19,53,92.453,0,No,1:35.637,,Gap,92.453,0,5283.403,5375.856,17,True,"Finished, lead lap",True,False,True,False,2,22
+2026,Japan,18,14,Fernando Alonso,Aston Martin,21,52,+1 lap,0,No,1:36.221,,Laps behind,,1,5283.403,,18,True,"Finished, lapped",True,False,True,False,3,22
+2026,Japan,19,77,Valtteri Bottas,Cadillac,20,52,+1 lap,0,No,1:36.269,,Laps behind,,1,5283.403,,19,True,"Finished, lapped",True,False,True,False,1,22
+2026,Japan,20,23,Alexander Albon,Williams,17,51,+2 laps,0,No,1:33.427,,Laps behind,,2,5283.403,,20,True,"Finished, lapped",True,False,True,False,-3,22
+2026,Japan,NC,18,Lance Stroll,Aston Martin,22,30,DNF,0,No,1:37.217,,DNF,,,5283.403,,,False,Retired,True,True,False,False,,22
+2026,Japan,NC,87,Oliver Bearman,Haas,18,20,DNF,0,No,1:35.604,,DNF,,,5283.403,,,False,Retired,True,True,False,False,,22
+2026,Miami,1,12,Kimi Antonelli,Mercedes,1,57,1:33:19.273,25,No,1:31.968,,Race time,0.0,0,5599.273,5599.273,1,True,"Finished, lead lap",True,False,True,True,0,22
+2026,Miami,2,1,Lando Norris,McLaren,4,57,3.264,18,Yes,1:31.869,,Gap,3.264,0,5599.273,5602.537,2,True,"Finished, lead lap",True,False,True,True,2,22
+2026,Miami,3,81,Oscar Piastri,McLaren,7,57,27.092,15,No,1:31.949,,Gap,27.092,0,5599.273,5626.365,3,True,"Finished, lead lap",True,False,True,True,4,22
+2026,Miami,4,63,George Russell,Mercedes,5,57,43.051,12,No,1:32.446,,Gap,43.051,0,5599.273,5642.324,4,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Miami,5,3,Max Verstappen,Red Bull Racing,2,57,48.949,10,No,1:33.110,,Gap,48.949,0,5599.273,5648.222,5,True,"Finished, lead lap",True,False,True,True,-3,22
+2026,Miami,6,44,Lewis Hamilton,Ferrari,6,57,53.753,8,No,1:32.676,,Gap,53.753,0,5599.273,5653.026,6,True,"Finished, lead lap",True,False,True,True,0,22
+2026,Miami,7,43,Franco Colapinto,Alpine,8,57,61.871,6,No,1:33.035,,Gap,61.871,0,5599.273,5661.144,7,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Miami,8,16,Charles Leclerc,Ferrari,3,57,64.245,4,No,1:32.515,,Gap,64.245,0,5599.273,5663.518,8,True,"Finished, lead lap",True,False,True,True,-5,22
+2026,Miami,9,55,Carlos Sainz,Williams,13,57,82.072,2,No,1:33.026,,Gap,82.072,0,5599.273,5681.345,9,True,"Finished, lead lap",True,False,True,True,4,22
+2026,Miami,10,23,Alexander Albon,Williams,15,57,90.972,1,No,1:33.784,,Gap,90.972,0,5599.273,5690.245,10,True,"Finished, lead lap",True,False,True,True,5,22
+2026,Miami,11,87,Oliver Bearman,Haas,12,56,+1 lap,0,No,1:33.744,,Laps behind,,1,5599.273,,11,True,"Finished, lapped",True,False,True,False,1,22
+2026,Miami,12,5,Gabriel Bortoleto,Audi,21,56,+1 lap,0,No,1:33.500,,Laps behind,,1,5599.273,,12,True,"Finished, lapped",True,False,True,False,9,22
+2026,Miami,13,31,Esteban Ocon,Haas,14,56,+1 lap,0,No,1:33.712,,Laps behind,,1,5599.273,,13,True,"Finished, lapped",True,False,True,False,1,22
+2026,Miami,14,41,Arvid Lindblad,Racing Bulls,16,56,+1 lap,0,No,1:34.058,,Laps behind,,1,5599.273,,14,True,"Finished, lapped",True,False,True,False,2,22
+2026,Miami,15,14,Fernando Alonso,Aston Martin,17,56,+1 lap,0,No,1:34.594,,Laps behind,,1,5599.273,,15,True,"Finished, lapped",True,False,True,False,2,22
+2026,Miami,16,11,Sergio Perez,Cadillac,20,56,+1 lap,0,No,1:34.895,,Laps behind,,1,5599.273,,16,True,"Finished, lapped",True,False,True,False,4,22
+2026,Miami,17,18,Lance Stroll,Aston Martin,18,56,+1 lap,0,No,1:34.716,,Laps behind,,1,5599.273,,17,True,"Finished, lapped",True,False,True,False,1,22
+2026,Miami,18,77,Valtteri Bottas,Cadillac,19,55,+2 laps,0,No,1:36.080,,Laps behind,,2,5599.273,,18,True,"Finished, lapped",True,False,True,False,1,22
+2026,Miami,NC,27,Nico Hulkenberg,Audi,10,7,DNF,0,No,1:34.523,,DNF,,,5599.273,,,False,Retired,True,True,False,False,,22
+2026,Miami,NC,30,Liam Lawson,Racing Bulls,11,6,DNF,0,No,1:34.814,,DNF,,,5599.273,,,False,Retired,True,True,False,False,,22
+2026,Miami,NC,10,Pierre Gasly,Alpine,9,4,DNF,0,No,1:34.856,,DNF,,,5599.273,,,False,Retired,True,True,False,False,,22
+2026,Miami,NC,6,Isack Hadjar,Red Bull Racing,22,4,DNF,0,No,1:34.833,,DNF,,,5599.273,,,False,Retired,True,True,False,False,,22
+2026,Canada,1,12,Kimi Antonelli,Mercedes,2,68,1:28:15.758,25,Yes,1:14.210,,Race time,0.0,0,5295.758,5295.758,1,True,"Finished, lead lap",True,False,True,True,1,21
+2026,Canada,2,44,Lewis Hamilton,Ferrari,5,68,10.768,18,No,1:14.573,,Gap,10.768,0,5295.758,5306.526,2,True,"Finished, lead lap",True,False,True,True,3,21
+2026,Canada,3,3,Max Verstappen,Red Bull Racing,6,68,11.276,15,No,1:14.398,,Gap,11.276,0,5295.758,5307.034,3,True,"Finished, lead lap",True,False,True,True,3,21
+2026,Canada,4,16,Charles Leclerc,Ferrari,8,68,44.151,12,No,1:15.297,,Gap,44.151,0,5295.758,5339.909,4,True,"Finished, lead lap",True,False,True,True,4,21
+2026,Canada,5,6,Isack Hadjar,Red Bull Racing,7,67,+1 lap,10,No,1:14.578,,Laps behind,,1,5295.758,,5,True,"Finished, lapped",True,False,True,True,2,21
+2026,Canada,6,43,Franco Colapinto,Alpine,10,67,+1 lap,8,No,1:15.462,,Laps behind,,1,5295.758,,6,True,"Finished, lapped",True,False,True,True,4,21
+2026,Canada,7,30,Liam Lawson,Racing Bulls,12,67,+1 lap,6,No,1:15.604,,Laps behind,,1,5295.758,,7,True,"Finished, lapped",True,False,True,True,5,21
+2026,Canada,8,10,Pierre Gasly,Alpine,14,67,+1 lap,4,No,1:15.390,,Laps behind,,1,5295.758,,8,True,"Finished, lapped",True,False,True,True,6,21
+2026,Canada,9,55,Carlos Sainz,Williams,15,67,+1 lap,2,No,1:15.852,,Laps behind,,1,5295.758,,9,True,"Finished, lapped",True,False,True,True,6,21
+2026,Canada,10,87,Oliver Bearman,Haas,16,67,+1 lap,1,No,1:16.002,,Laps behind,,1,5295.758,,10,True,"Finished, lapped",True,False,True,True,6,21
+2026,Canada,11,81,Oscar Piastri,McLaren,4,66,+2 laps,0,No,1:15.456,,Laps behind,,2,5295.758,,11,True,"Finished, lapped",True,False,True,False,-7,21
+2026,Canada,12,27,Nico Hulkenberg,Audi,11,66,+2 laps,0,No,1:16.275,,Laps behind,,2,5295.758,,12,True,"Finished, lapped",True,False,True,False,-1,21
+2026,Canada,13,5,Gabriel Bortoleto,Audi,13,66,+2 laps,0,No,1:16.221,,Laps behind,,2,5295.758,,13,True,"Finished, lapped",True,False,True,False,0,21
+2026,Canada,14,31,Esteban Ocon,Haas,17,66,+2 laps,0,No,1:16.577,,Laps behind,,2,5295.758,,14,True,"Finished, lapped",True,False,True,False,3,21
+2026,Canada,15,18,Lance Stroll,Aston Martin,22,64,+4 laps,0,No,1:18.721,,Laps behind,,4,5295.758,,15,True,"Finished, lapped",True,False,True,False,7,21
+2026,Canada,16,77,Valtteri Bottas,Cadillac,21,64,+4 laps,0,No,1:17.725,,Laps behind,,4,5295.758,,16,True,"Finished, lapped",True,False,True,False,5,21
+2026,Canada,NC,11,Sergio Perez,Cadillac,20,39,DNF,0,No,1:16.915,,DNF,,,5295.758,,,False,Retired,True,True,False,False,,21
+2026,Canada,NC,1,Lando Norris,McLaren,3,38,DNF,0,No,1:15.845,,DNF,,,5295.758,,,False,Retired,True,True,False,False,,21
+2026,Canada,NC,63,George Russell,Mercedes,1,29,DNF,0,No,1:15.477,,DNF,,,5295.758,,,False,Retired,True,True,False,False,,21
+2026,Canada,NC,14,Fernando Alonso,Aston Martin,19,23,DNF,0,No,1:19.635,,DNF,,,5295.758,,,False,Retired,True,True,False,False,,21
+2026,Canada,NC,23,Alexander Albon,Williams,18,11,DNF,0,No,1:17.221,,DNF,,,5295.758,,,False,Retired,True,True,False,False,,21
+2026,Canada,NC,41,Arvid Lindblad,Racing Bulls,9,0,DNS,0,No,,,DNS,,,5295.758,,,False,Did not start,False,False,False,False,,21
+2026,Monaco,1,12,Kimi Antonelli,Mercedes,1,78,2:23:31.243,25,Yes,1:13.481,,Race time,0.0,0,8611.243,8611.243,1,True,"Finished, lead lap",True,False,True,True,0,22
+2026,Monaco,2,44,Lewis Hamilton,Ferrari,3,78,6.271,18,No,1:14.643,,Gap,6.271,0,8611.243,8617.514,2,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Monaco,3,6,Isack Hadjar,Red Bull Racing,5,78,23.394,15,No,1:15.669,,Gap,23.394,0,8611.243,8634.637,3,True,"Finished, lead lap",True,False,True,True,2,22
+2026,Monaco,4,81,Oscar Piastri,McLaren,7,78,24.261,12,No,1:15.816,,Gap,24.261,0,8611.243,8635.504,4,True,"Finished, lead lap",True,False,True,True,3,22
+2026,Monaco,5,30,Liam Lawson,Racing Bulls,10,78,26.553,10,No,1:15.754,,Gap,26.553,0,8611.243,8637.796,5,True,"Finished, lead lap",True,False,True,True,5,22
+2026,Monaco,6,41,Arvid Lindblad,Racing Bulls,15,78,29.01,8,No,1:15.908,,Gap,29.01,0,8611.243,8640.253,6,True,"Finished, lead lap",True,False,True,True,9,22
+2026,Monaco,7,10,Pierre Gasly,Alpine,9,78,30.369,6,No,1:15.497,,Gap,30.369,0,8611.243,8641.612,7,True,"Finished, lead lap",True,False,True,True,2,22
+2026,Monaco,8,23,Alexander Albon,Williams,11,78,33.413,4,No,1:16.393,,Gap,33.413,0,8611.243,8644.656,8,True,"Finished, lead lap",True,False,True,True,3,22
+2026,Monaco,9,31,Esteban Ocon,Haas,17,78,37.14,2,No,1:16.914,,Gap,37.14,0,8611.243,8648.383,9,True,"Finished, lead lap",True,False,True,True,8,22
+2026,Monaco,10,14,Fernando Alonso,Aston Martin,21,78,41.899,1,No,1:17.120,,Gap,41.899,0,8611.243,8653.142,10,True,"Finished, lead lap",True,False,True,True,11,22
+2026,Monaco,11,5,Gabriel Bortoleto,Audi,16,78,42.748,0,No,1:16.803,,Gap,42.748,0,8611.243,8653.991,11,True,"Finished, lead lap",True,False,True,False,5,22
+2026,Monaco,12,63,George Russell,Mercedes,6,78,43.353,0,No,1:15.773,,Gap,43.353,0,8611.243,8654.596,12,True,"Finished, lead lap",True,False,True,False,-6,22
+2026,Monaco,13,27,Nico Hulkenberg,Audi,13,78,44.102,0,No,1:16.332,,Gap,44.102,0,8611.243,8655.345,13,True,"Finished, lead lap",True,False,True,False,0,22
+2026,Monaco,14,43,Franco Colapinto,Alpine,14,78,48.964,0,No,1:16.316,,Gap,48.964,0,8611.243,8660.207,14,True,"Finished, lead lap",True,False,True,False,0,22
+2026,Monaco,15,11,Sergio Perez,Cadillac,18,78,49.153,0,No,1:16.891,,Gap,49.153,0,8611.243,8660.396,15,True,"Finished, lead lap",True,False,True,False,3,22
+2026,Monaco,16,55,Carlos Sainz,Williams,12,70,DNF,0,No,1:18.022,,DNF,,,8611.243,,16,True,"Retired, classified",True,True,False,False,-4,22
+2026,Monaco,NC,16,Charles Leclerc,Ferrari,4,64,DNF,0,No,1:15.964,,DNF,,,8611.243,,,False,Retired,True,True,False,False,,22
+2026,Monaco,NC,18,Lance Stroll,Aston Martin,22,56,DNF,0,No,1:18.845,,DNF,,,8611.243,,,False,Retired,True,True,False,False,,22
+2026,Monaco,NC,1,Lando Norris,McLaren,8,43,DNF,0,No,1:17.670,,DNF,,,8611.243,,,False,Retired,True,True,False,False,,22
+2026,Monaco,NC,87,Oliver Bearman,Haas,19,27,DNF,0,No,1:18.475,,DNF,,,8611.243,,,False,Retired,True,True,False,False,,22
+2026,Monaco,NC,77,Valtteri Bottas,Cadillac,20,15,DNF,0,No,1:20.494,,DNF,,,8611.243,,,False,Retired,True,True,False,False,,22
+2026,Monaco,NC,3,Max Verstappen,Red Bull Racing,2,0,DNF,0,No,,,DNF,,,8611.243,,,False,Retired,True,True,False,False,,22
+2026,Barcelona-Catalunya,1,44,Lewis Hamilton,Ferrari,2,66,1:32:28.105,25,Yes,1:20.122,,Race time,0.0,0,5548.105,5548.105,1,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Barcelona-Catalunya,2,63,George Russell,Mercedes,1,66,19.561,18,No,1:20.640,,Gap,19.561,0,5548.105,5567.666,2,True,"Finished, lead lap",True,False,True,True,-1,22
+2026,Barcelona-Catalunya,3,1,Lando Norris,McLaren,4,66,23.719,15,No,1:20.232,,Gap,23.719,0,5548.105,5571.824,3,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Barcelona-Catalunya,4,3,Max Verstappen,Red Bull Racing,5,66,40.497,12,No,1:20.230,,Gap,40.497,0,5548.105,5588.602,4,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Barcelona-Catalunya,5,81,Oscar Piastri,McLaren,7,66,58.661,10,No,1:20.835,,Gap,58.661,0,5548.105,5606.766,5,True,"Finished, lead lap",True,False,True,True,2,22
+2026,Barcelona-Catalunya,6,6,Isack Hadjar,Red Bull Racing,6,65,+1 lap,8,No,1:20.150,,Laps behind,,1,5548.105,,6,True,"Finished, lapped",True,False,True,True,0,22
+2026,Barcelona-Catalunya,7,10,Pierre Gasly,Alpine,14,65,+1 lap,6,No,1:21.960,,Laps behind,,1,5548.105,,7,True,"Finished, lapped",True,False,True,True,7,22
+2026,Barcelona-Catalunya,8,30,Liam Lawson,Racing Bulls,8,65,+1 lap,4,No,1:22.691,,Laps behind,,1,5548.105,,8,True,"Finished, lapped",True,False,True,True,0,22
+2026,Barcelona-Catalunya,9,41,Arvid Lindblad,Racing Bulls,11,65,+1 lap,2,No,1:21.914,,Laps behind,,1,5548.105,,9,True,"Finished, lapped",True,False,True,True,2,22
+2026,Barcelona-Catalunya,10,43,Franco Colapinto,Alpine,13,65,+1 lap,1,No,1:22.449,,Laps behind,,1,5548.105,,10,True,"Finished, lapped",True,False,True,True,3,22
+2026,Barcelona-Catalunya,11,5,Gabriel Bortoleto,Audi,12,64,+2 laps,0,No,1:21.446,,Laps behind,,2,5548.105,,11,True,"Finished, lapped",True,False,True,False,1,22
+2026,Barcelona-Catalunya,12,55,Carlos Sainz,Williams,16,64,+2 laps,0,No,1:22.061,,Laps behind,,2,5548.105,,12,True,"Finished, lapped",True,False,True,False,4,22
+2026,Barcelona-Catalunya,13,31,Esteban Ocon,Haas,17,64,+2 laps,0,No,1:21.643,,Laps behind,,2,5548.105,,13,True,"Finished, lapped",True,False,True,False,4,22
+2026,Barcelona-Catalunya,14,11,Sergio Perez,Cadillac,19,63,+3 laps,0,No,1:22.820,,Laps behind,,3,5548.105,,14,True,"Finished, lapped",True,False,True,False,5,22
+2026,Barcelona-Catalunya,15,16,Charles Leclerc,Ferrari,10,62,DNF,0,No,1:20.379,,DNF,,,5548.105,,15,True,"Retired, classified",True,True,False,False,-5,22
+2026,Barcelona-Catalunya,16,12,Kimi Antonelli,Mercedes,3,61,DNF,0,No,1:20.704,,DNF,,,5548.105,,16,True,"Retired, classified",True,True,False,False,-13,22
+2026,Barcelona-Catalunya,17,87,Oliver Bearman,Haas,15,60,DNF,0,No,1:22.419,,DNF,,,5548.105,,17,True,"Retired, classified",True,True,False,False,-2,22
+2026,Barcelona-Catalunya,NC,23,Alexander Albon,Williams,18,55,+11 laps,0,No,1:21.744,,Laps behind,,11,5548.105,,,False,"Running, not classified",True,False,False,False,,22
+2026,Barcelona-Catalunya,NC,14,Fernando Alonso,Aston Martin,22,37,DNF,0,No,1:25.366,,DNF,,,5548.105,,,False,Retired,True,True,False,False,,22
+2026,Barcelona-Catalunya,NC,27,Nico Hulkenberg,Audi,9,29,DNF,0,No,1:23.447,,DNF,,,5548.105,,,False,Retired,True,True,False,False,,22
+2026,Barcelona-Catalunya,NC,77,Valtteri Bottas,Cadillac,20,15,DNF,0,No,1:25.745,,DNF,,,5548.105,,,False,Retired,True,True,False,False,,22
+2026,Barcelona-Catalunya,NC,18,Lance Stroll,Aston Martin,21,5,DNF,0,No,1:25.904,,DNF,,,5548.105,,,False,Retired,True,True,False,False,,22
+2026,Austria,1,63,George Russell,Mercedes,1,71,1:26:37.979,25,No,1:10.683,,Race time,0.0,0,5197.979,5197.979,1,True,"Finished, lead lap",True,False,True,True,0,22
+2026,Austria,2,3,Max Verstappen,Red Bull Racing,5,71,1.611,18,No,1:10.483,,Gap,1.611,0,5197.979,5199.59,2,True,"Finished, lead lap",True,False,True,True,3,22
+2026,Austria,3,12,Kimi Antonelli,Mercedes,4,71,1.986,15,Yes,1:10.374,,Gap,1.986,0,5197.979,5199.965,3,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Austria,4,81,Oscar Piastri,McLaren,7,71,21.809,12,No,1:10.595,,Gap,21.809,0,5197.979,5219.788,4,True,"Finished, lead lap",True,False,True,True,3,22
+2026,Austria,5,44,Lewis Hamilton,Ferrari,3,71,26.393,10,No,1:10.946,,Gap,26.393,0,5197.979,5224.372,5,True,"Finished, lead lap",True,False,True,True,-2,22
+2026,Austria,6,6,Isack Hadjar,Red Bull Racing,8,71,29.399,8,No,1:10.947,,Gap,29.399,0,5197.979,5227.378,6,True,"Finished, lead lap",True,False,True,True,2,22
+2026,Austria,7,1,Lando Norris,McLaren,6,71,31.505,6,No,1:10.652,,Gap,31.505,0,5197.979,5229.484,7,True,"Finished, lead lap",True,False,True,True,-1,22
+2026,Austria,8,16,Charles Leclerc,Ferrari,2,71,45.659,4,No,1:10.606,,Gap,45.659,0,5197.979,5243.638,8,True,"Finished, lead lap",True,False,True,True,-6,22
+2026,Austria,9,30,Liam Lawson,Racing Bulls,9,70,+1 lap,2,No,1:11.547,,Laps behind,,1,5197.979,,9,True,"Finished, lapped",True,False,True,True,0,22
+2026,Austria,10,41,Arvid Lindblad,Racing Bulls,10,70,+1 lap,1,No,1:11.587,,Laps behind,,1,5197.979,,10,True,"Finished, lapped",True,False,True,True,0,22
+2026,Austria,11,5,Gabriel Bortoleto,Audi,12,70,+1 lap,0,No,1:11.866,,Laps behind,,1,5197.979,,11,True,"Finished, lapped",True,False,True,False,1,22
+2026,Austria,12,27,Nico Hulkenberg,Audi,14,70,+1 lap,0,No,1:11.634,,Laps behind,,1,5197.979,,12,True,"Finished, lapped",True,False,True,False,2,22
+2026,Austria,13,10,Pierre Gasly,Alpine,11,70,+1 lap,0,No,1:11.466,,Laps behind,,1,5197.979,,13,True,"Finished, lapped",True,False,True,False,-2,22
+2026,Austria,14,87,Oliver Bearman,Haas,13,70,+1 lap,0,No,1:12.207,,Laps behind,,1,5197.979,,14,True,"Finished, lapped",True,False,True,False,-1,22
+2026,Austria,15,43,Franco Colapinto,Alpine,16,70,+1 lap,0,No,1:11.795,,Laps behind,,1,5197.979,,15,True,"Finished, lapped",True,False,True,False,1,22
+2026,Austria,16,31,Esteban Ocon,Haas,15,69,+2 laps,0,No,1:12.979,,Laps behind,,2,5197.979,,16,True,"Finished, lapped",True,False,True,False,-1,22
+2026,Austria,17,23,Alexander Albon,Williams,18,69,+2 laps,0,No,1:13.137,,Laps behind,,2,5197.979,,17,True,"Finished, lapped",True,False,True,False,1,22
+2026,Austria,18,14,Fernando Alonso,Aston Martin,21,68,+3 laps,0,No,1:12.501,,Laps behind,,3,5197.979,,18,True,"Finished, lapped",True,False,True,False,3,22
+2026,Austria,NC,18,Lance Stroll,Aston Martin,22,45,DNF,0,No,1:13.796,,DNF,,,5197.979,,,False,Retired,True,True,False,False,,22
+2026,Austria,NC,55,Carlos Sainz,Williams,17,23,DNF,0,No,1:13.694,,DNF,,,5197.979,,,False,Retired,True,True,False,False,,22
+2026,Austria,NC,11,Sergio Perez,Cadillac,19,4,DNF,0,No,1:14.448,,DNF,,,5197.979,,,False,Retired,True,True,False,False,,22
+2026,Austria,NC,77,Valtteri Bottas,Cadillac,20,2,DNF,0,No,,,DNF,,,5197.979,,,False,Retired,True,True,False,False,,22
+2026,Great Britain,1,16,Charles Leclerc,Ferrari,2,52,1:27:11.335,25,No,1:32.871,,Race time,0.0,0,5231.335,5231.335,1,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Great Britain,2,63,George Russell,Mercedes,4,52,0.427,18,No,1:32.489,,Gap,0.427,0,5231.335,5231.762,2,True,"Finished, lead lap",True,False,True,True,2,22
+2026,Great Britain,3,44,Lewis Hamilton,Ferrari,3,52,0.772,15,No,1:32.309,,Gap,0.772,0,5231.335,5232.107,3,True,"Finished, lead lap",True,False,True,True,0,22
+2026,Great Britain,4,1,Lando Norris,McLaren,6,52,1.149,12,No,1:32.625,,Gap,1.149,0,5231.335,5232.484,4,True,"Finished, lead lap",True,False,True,True,2,22
+2026,Great Britain,5,6,Isack Hadjar,Red Bull Racing,5,52,1.598,10,No,1:32.268,,Gap,1.598,0,5231.335,5232.933,5,True,"Finished, lead lap",True,False,True,True,0,22
+2026,Great Britain,6,30,Liam Lawson,Racing Bulls,10,52,2.023,8,No,1:33.648,,Gap,2.023,0,5231.335,5233.358,6,True,"Finished, lead lap",True,False,True,True,4,22
+2026,Great Britain,7,41,Arvid Lindblad,Racing Bulls,9,52,2.214,6,No,1:33.632,,Gap,2.214,0,5231.335,5233.549,7,True,"Finished, lead lap",True,False,True,True,2,22
+2026,Great Britain,8,5,Gabriel Bortoleto,Audi,11,52,2.413,4,No,1:33.650,,Gap,2.413,0,5231.335,5233.748,8,True,"Finished, lead lap",True,False,True,True,3,22
+2026,Great Britain,9,43,Franco Colapinto,Alpine,19,52,3.229,2,No,1:34.281,,Gap,3.229,0,5231.335,5234.564,9,True,"Finished, lead lap",True,False,True,True,10,22
+2026,Great Britain,10,10,Pierre Gasly,Alpine,15,52,3.445,1,No,1:34.179,,Gap,3.445,0,5231.335,5234.78,10,True,"Finished, lead lap",True,False,True,True,5,22
+2026,Great Britain,11,81,Oscar Piastri,McLaren,8,52,4.014,0,No,1:32.917,,Gap,4.014,0,5231.335,5235.349,11,True,"Finished, lead lap",True,False,True,False,-3,22
+2026,Great Britain,12,87,Oliver Bearman,Haas,13,52,5.245,0,No,1:34.455,,Gap,5.245,0,5231.335,5236.58,12,True,"Finished, lead lap",True,False,True,False,1,22
+2026,Great Britain,13,31,Esteban Ocon,Haas,17,52,5.512,0,No,1:34.792,,Gap,5.512,0,5231.335,5236.847,13,True,"Finished, lead lap",True,False,True,False,4,22
+2026,Great Britain,14,11,Sergio Perez,Cadillac,20,52,7.403,0,No,1:35.520,,Gap,7.403,0,5231.335,5238.738,14,True,"Finished, lead lap",True,False,True,False,6,22
+2026,Great Britain,15,12,Kimi Antonelli,Mercedes,1,52,8.005,0,Yes,1:31.777,,Gap,8.005,0,5231.335,5239.34,15,True,"Finished, lead lap",True,False,True,False,-14,22
+2026,Great Britain,16,77,Valtteri Bottas,Cadillac,18,52,8.162,0,No,1:35.893,,Gap,8.162,0,5231.335,5239.497,16,True,"Finished, lead lap",True,False,True,False,2,22
+2026,Great Britain,17,55,Carlos Sainz,Williams,14,51,+1 lap,0,No,1:32.734,,Laps behind,,1,5231.335,,17,True,"Finished, lapped",True,False,True,False,-3,22
+2026,Great Britain,18,14,Fernando Alonso,Aston Martin,21,51,+1 lap,0,No,1:35.827,,Laps behind,,1,5231.335,,18,True,"Finished, lapped",True,False,True,False,3,22
+2026,Great Britain,19,18,Lance Stroll,Aston Martin,22,51,+1 lap,0,No,1:37.232,,Laps behind,,1,5231.335,,19,True,"Finished, lapped",True,False,True,False,3,22
+2026,Great Britain,20,3,Max Verstappen,Red Bull Racing,7,46,DNF,0,No,1:32.101,,DNF,,,5231.335,,20,True,"Retired, classified",True,True,False,False,-13,22
+2026,Great Britain,NC,23,Alexander Albon,Williams,16,43,DNF,0,No,1:33.867,,DNF,,,5231.335,,,False,Retired,True,True,False,False,,22
+2026,Great Britain,NC,27,Nico Hulkenberg,Audi,12,36,DNF,0,No,1:33.433,,DNF,,,5231.335,,,False,Retired,True,True,False,False,,22
+2026,Belgium,1,12,Kimi Antonelli,Mercedes,1,44,1:24:42.479,25,No,1:49.098,,Race time,0.0,0,5082.479,5082.479,1,True,"Finished, lead lap",True,False,True,True,0,22
+2026,Belgium,2,16,Charles Leclerc,Ferrari,4,44,1.952,18,No,1:49.333,,Gap,1.952,0,5082.479,5084.431,2,True,"Finished, lead lap",True,False,True,True,2,22
+2026,Belgium,3,3,Max Verstappen,Red Bull Racing,2,44,11.586,15,No,1:49.618,,Gap,11.586,0,5082.479,5094.065,3,True,"Finished, lead lap",True,False,True,True,-1,22
+2026,Belgium,4,44,Lewis Hamilton,Ferrari,5,44,17.245,12,No,1:49.454,,Gap,17.245,0,5082.479,5099.724,4,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Belgium,5,81,Oscar Piastri,McLaren,6,44,18.988,10,No,1:49.562,,Gap,18.988,0,5082.479,5101.467,5,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Belgium,6,6,Isack Hadjar,Red Bull Racing,21,44,23.307,8,No,1:49.298,,Gap,23.307,0,5082.479,5105.786,6,True,"Finished, lead lap",True,False,True,True,15,22
+2026,Belgium,7,1,Lando Norris,McLaren,13,44,24.014,6,Yes,1:48.890,,Gap,24.014,0,5082.479,5106.493,7,True,"Finished, lead lap",True,False,True,True,6,22
+2026,Belgium,8,5,Gabriel Bortoleto,Audi,8,44,49.14,4,No,1:50.334,,Gap,49.14,0,5082.479,5131.619,8,True,"Finished, lead lap",True,False,True,True,0,22
+2026,Belgium,9,41,Arvid Lindblad,Racing Bulls,7,44,50.406,2,No,1:50.536,,Gap,50.406,0,5082.479,5132.885,9,True,"Finished, lead lap",True,False,True,True,-2,22
+2026,Belgium,10,43,Franco Colapinto,Alpine,11,44,76.037,1,No,1:51.162,,Gap,76.037,0,5082.479,5158.516,10,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Belgium,11,10,Pierre Gasly,Alpine,10,44,76.991,0,No,1:51.101,,Gap,76.991,0,5082.479,5159.47,11,True,"Finished, lead lap",True,False,True,False,-1,22
+2026,Belgium,12,30,Liam Lawson,Racing Bulls,9,44,77.523,0,No,1:51.075,,Gap,77.523,0,5082.479,5160.002,12,True,"Finished, lead lap",True,False,True,False,-3,22
+2026,Belgium,13,27,Nico Hulkenberg,Audi,12,44,78.348,0,No,1:50.503,,Gap,78.348,0,5082.479,5160.827,13,True,"Finished, lead lap",True,False,True,False,-1,22
+2026,Belgium,14,87,Oliver Bearman,Haas,14,44,94.465,0,No,1:51.109,,Gap,94.465,0,5082.479,5176.944,14,True,"Finished, lead lap",True,False,True,False,0,22
+2026,Belgium,15,23,Alexander Albon,Williams,15,44,104.684,0,No,1:51.894,,Gap,104.684,0,5082.479,5187.163,15,True,"Finished, lead lap",True,False,True,False,0,22
+2026,Belgium,16,55,Carlos Sainz,Williams,19,44,105.856,0,No,1:51.363,,Gap,105.856,0,5082.479,5188.335,16,True,"Finished, lead lap",True,False,True,False,3,22
+2026,Belgium,17,31,Esteban Ocon,Haas,16,44,110.925,0,No,1:51.900,,Gap,110.925,0,5082.479,5193.404,17,True,"Finished, lead lap",True,False,True,False,-1,22
+2026,Belgium,18,77,Valtteri Bottas,Cadillac,17,43,+1 lap,0,No,1:52.011,,Laps behind,,1,5082.479,,18,True,"Finished, lapped",True,False,True,False,-1,22
+2026,Belgium,19,14,Fernando Alonso,Aston Martin,22,42,+2 laps,0,No,1:52.948,,Laps behind,,2,5082.479,,19,True,"Finished, lapped",True,False,True,False,3,22
+2026,Belgium,NC,18,Lance Stroll,Aston Martin,20,25,DNF,0,No,1:53.980,,DNF,,,5082.479,,,False,Retired,True,True,False,False,,22
+2026,Belgium,NC,11,Sergio Perez,Cadillac,18,13,DNF,0,No,1:53.520,,DNF,,,5082.479,,,False,Retired,True,True,False,False,,22
+2026,Belgium,NC,63,George Russell,Mercedes,3,0,DNF,0,No,,,DNF,,,5082.479,,,False,Retired,True,True,False,False,,22
+2026,Hungary,1,1,Lando Norris,McLaren,1,70,1:39:56.180,25,No,1:22.491,,Race time,0.0,0,5996.18,5996.18,1,True,"Finished, lead lap",True,False,True,True,0,22
+2026,Hungary,2,3,Max Verstappen,Red Bull Racing,4,70,15.08,18,No,1:23.433,,Gap,15.08,0,5996.18,6011.26,2,True,"Finished, lead lap",True,False,True,True,2,22
+2026,Hungary,3,12,Kimi Antonelli,Mercedes,7,70,18.728,15,No,1:22.415,,Gap,18.728,0,5996.18,6014.908,3,True,"Finished, lead lap",True,False,True,True,4,22
+2026,Hungary,4,16,Charles Leclerc,Ferrari,2,70,23.84,12,Yes,1:22.000,,Gap,23.84,0,5996.18,6020.02,4,True,"Finished, lead lap",True,False,True,True,-2,22
+2026,Hungary,5,44,Lewis Hamilton,Ferrari,5,70,24.54,10,No,1:22.300,,Gap,24.54,0,5996.18,6020.72,5,True,"Finished, lead lap",True,False,True,True,0,22
+2026,Hungary,6,6,Isack Hadjar,Red Bull Racing,8,70,55.488,8,No,1:23.218,,Gap,55.488,0,5996.18,6051.668,6,True,"Finished, lead lap",True,False,True,True,2,22
+2026,Hungary,7,63,George Russell,Mercedes,6,70,57.503,6,No,1:22.589,,Gap,57.503,0,5996.18,6053.683,7,True,"Finished, lead lap",True,False,True,True,-1,22
+2026,Hungary,8,30,Liam Lawson,Racing Bulls,11,69,+1 lap,4,No,1:23.900,,Laps behind,,1,5996.18,,8,True,"Finished, lapped",True,False,True,True,3,22
+2026,Hungary,9,27,Nico Hulkenberg,Audi,10,69,+1 lap,2,No,1:23.964,,Laps behind,,1,5996.18,,9,True,"Finished, lapped",True,False,True,True,1,22
+2026,Hungary,10,41,Arvid Lindblad,Racing Bulls,9,69,+1 lap,0,No,1:25.931,,Laps behind,,1,5996.18,,10,True,"Finished, lapped",True,False,True,False,-1,22
+2026,Hungary,11,5,Gabriel Bortoleto,Audi,14,69,+1 lap,0,No,1:24.783,,Laps behind,,1,5996.18,,11,True,"Finished, lapped",True,False,True,False,3,22
+2026,Hungary,12,10,Pierre Gasly,Alpine,12,69,+1 lap,0,No,1:22.871,,Laps behind,,1,5996.18,,12,True,"Finished, lapped",True,False,True,False,0,22
+2026,Hungary,13,18,Lance Stroll,Aston Martin,20,69,+1 lap,0,No,1:24.718,,Laps behind,,1,5996.18,,13,True,"Finished, lapped",True,False,True,False,7,22
+2026,Hungary,14,14,Fernando Alonso,Aston Martin,16,69,+1 lap,0,No,1:23.679,,Laps behind,,1,5996.18,,14,True,"Finished, lapped",True,False,True,False,2,22
+2026,Hungary,15,43,Franco Colapinto,Alpine,13,68,+2 laps,0,No,1:24.624,,Laps behind,,2,5996.18,,15,True,"Finished, lapped",True,False,True,False,-2,22
+2026,Hungary,16,31,Esteban Ocon,Haas,15,68,+2 laps,0,No,1:25.889,,Laps behind,,2,5996.18,,16,True,"Finished, lapped",True,False,True,False,-1,22
+2026,Hungary,17,23,Alexander Albon,Williams,19,68,+2 laps,0,No,1:25.403,,Laps behind,,2,5996.18,,17,True,"Finished, lapped",True,False,True,False,2,22
+2026,Hungary,18,55,Carlos Sainz,Williams,18,68,+2 laps,0,No,1:24.864,,Laps behind,,2,5996.18,,18,True,"Finished, lapped",True,False,True,False,0,22
+2026,Hungary,19,87,Oliver Bearman,Haas,17,68,+2 laps,0,No,1:25.884,,Laps behind,,2,5996.18,,19,True,"Finished, lapped",True,False,True,False,-2,22
+2026,Hungary,NC,81,Oscar Piastri,McLaren,3,55,DNF,0,No,1:23.896,,DNF,,,5996.18,,,False,Retired,True,True,False,False,,22
+2026,Hungary,NC,11,Sergio Perez,Cadillac,22,48,DNF,0,No,1:26.342,,DNF,,,5996.18,,,False,Retired,True,True,False,False,,22
+2026,Hungary,NC,77,Valtteri Bottas,Cadillac,21,13,DNF,0,No,1:27.959,,DNF,,,5996.18,,,False,Retired,True,True,False,False,,22
+2026,Netherlands,1,1,Lando Norris,McLaren,1,72,2:04:44.859,25,No,1:14.321,,Race time,0.0,0,7484.859,7484.859,1,True,"Finished, lead lap",True,False,True,True,0,22
+2026,Netherlands,2,12,Kimi Antonelli,Mercedes,3,72,11.536,18,No,1:14.571,,Gap,11.536,0,7484.859,7496.395,2,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Netherlands,3,63,George Russell,Mercedes,2,72,15.906,15,No,1:15.393,,Gap,15.906,0,7484.859,7500.765,3,True,"Finished, lead lap",True,False,True,True,-1,22
+2026,Netherlands,4,44,Lewis Hamilton,Ferrari,5,72,16.755,12,No,1:14.566,,Gap,16.755,0,7484.859,7501.614,4,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Netherlands,5,16,Charles Leclerc,Ferrari,6,72,17.258,10,Yes,1:14.230,,Gap,17.258,0,7484.859,7502.117,5,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Netherlands,6,81,Oscar Piastri,McLaren,4,72,32.332,8,No,1:14.303,,Gap,32.332,0,7484.859,7517.191,6,True,"Finished, lead lap",True,False,True,True,-2,22
+2026,Netherlands,7,30,Liam Lawson,Red Bull Racing,8,72,79.915,6,No,1:15.435,,Gap,79.915,0,7484.859,7564.774,7,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Netherlands,8,27,Nico Hulkenberg,Audi,13,71,+1 lap,4,No,1:16.048,,Laps behind,,1,7484.859,,8,True,"Finished, lapped",True,False,True,True,5,22
+2026,Netherlands,9,14,Fernando Alonso,Aston Martin,18,71,+1 lap,2,No,1:16.946,,Laps behind,,1,7484.859,,9,True,"Finished, lapped",True,False,True,True,9,22
+2026,Netherlands,10,10,Pierre Gasly,Alpine,11,71,+1 lap,1,No,1:16.220,,Laps behind,,1,7484.859,,10,True,"Finished, lapped",True,False,True,True,1,22
+2026,Netherlands,11,22,Yuki Tsunoda,Racing Bulls,12,71,+1 lap,0,No,1:16.639,,Laps behind,,1,7484.859,,11,True,"Finished, lapped",True,False,True,False,1,22
+2026,Netherlands,12,41,Arvid Lindblad,Racing Bulls,10,71,+1 lap,0,No,1:16.653,,Laps behind,,1,7484.859,,12,True,"Finished, lapped",True,False,True,False,-2,22
+2026,Netherlands,13,5,Gabriel Bortoleto,Audi,9,71,+1 lap,0,No,1:15.515,,Laps behind,,1,7484.859,,13,True,"Finished, lapped",True,False,True,False,-4,22
+2026,Netherlands,14,43,Franco Colapinto,Alpine,14,70,+2 laps,0,No,1:15.578,,Laps behind,,2,7484.859,,14,True,"Finished, lapped",True,False,True,False,0,22
+2026,Netherlands,15,11,Sergio Perez,Cadillac,22,70,+2 laps,0,No,1:17.523,,Laps behind,,2,7484.859,,15,True,"Finished, lapped",True,False,True,False,7,22
+2026,Netherlands,16,55,Carlos Sainz,Williams,17,70,+2 laps,0,No,1:17.328,,Laps behind,,2,7484.859,,16,True,"Finished, lapped",True,False,True,False,1,22
+2026,Netherlands,17,23,Alexander Albon,Williams,16,66,DNF,0,No,1:17.147,,DNF,,,7484.859,,17,True,"Retired, classified",True,True,False,False,-1,22
+2026,Netherlands,NC,77,Valtteri Bottas,Cadillac,21,61,DNF,0,No,1:17.822,,DNF,,,7484.859,,,False,Retired,True,True,False,False,,22
+2026,Netherlands,NC,31,Esteban Ocon,Haas,15,52,DNF,0,No,1:17.588,,DNF,,,7484.859,,,False,Retired,True,True,False,False,,22
+2026,Netherlands,NC,18,Lance Stroll,Aston Martin,19,45,DNF,0,No,1:17.883,,DNF,,,7484.859,,,False,Retired,True,True,False,False,,22
+2026,Netherlands,NC,87,Oliver Bearman,Haas,20,2,DNF,0,No,,,DNF,,,7484.859,,,False,Retired,True,True,False,False,,22
+2026,Netherlands,NC,3,Max Verstappen,Red Bull Racing,7,0,DNF,0,No,,,DNF,,,7484.859,,,False,Retired,True,True,False,False,,22
+2026,Italy,1,12,Kimi Antonelli,Mercedes,19,53,1:51:15.281,25,Yes,1:23.504,"fastest-lap flag missing in source; set from lowest lap time (1:23.504, confirmed by F1 DHL Fastest Lap Award)",Race time,0.0,0,6675.281,6675.281,1,True,"Finished, lead lap",True,False,True,True,18,22
+2026,Italy,2,63,George Russell,Mercedes,2,53,3.857,18,No,1:24.390,,Gap,3.857,0,6675.281,6679.138,2,True,"Finished, lead lap",True,False,True,True,0,22
+2026,Italy,3,3,Max Verstappen,Red Bull Racing,5,53,14.718,15,No,1:24.242,,Gap,14.718,0,6675.281,6689.999,3,True,"Finished, lead lap",True,False,True,True,2,22
+2026,Italy,4,1,Lando Norris,McLaren,8,53,19.056,12,No,1:24.864,,Gap,19.056,0,6675.281,6694.337,4,True,"Finished, lead lap",True,False,True,True,4,22
+2026,Italy,5,81,Oscar Piastri,McLaren,6,53,19.253,10,No,1:25.125,,Gap,19.253,0,6675.281,6694.534,5,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Italy,6,44,Lewis Hamilton,Ferrari,4,53,24.655,8,No,1:25.300,,Gap,24.655,0,6675.281,6699.936,6,True,"Finished, lead lap",True,False,True,True,-2,22
+2026,Italy,7,10,Pierre Gasly,Alpine,1,53,27.351,6,No,1:24.927,,Gap,27.351,0,6675.281,6702.632,7,True,"Finished, lead lap",True,False,True,True,-6,22
+2026,Italy,8,41,Arvid Lindblad,Racing Bulls,9,53,45.136,4,No,1:26.028,,Gap,45.136,0,6675.281,6720.417,8,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Italy,9,43,Franco Colapinto,Alpine,7,53,47.353,2,No,1:24.933,,Gap,47.353,0,6675.281,6722.634,9,True,"Finished, lead lap",True,False,True,True,-2,22
+2026,Italy,10,22,Yuki Tsunoda,Racing Bulls,15,53,58.187,1,No,1:26.320,,Gap,58.187,0,6675.281,6733.468,10,True,"Finished, lead lap",True,False,True,True,5,22
+2026,Italy,11,5,Gabriel Bortoleto,Audi,10,53,65.187,0,No,1:26.188,,Gap,65.187,0,6675.281,6740.468,11,True,"Finished, lead lap",True,False,True,False,-1,22
+2026,Italy,12,27,Nico Hulkenberg,Audi,12,53,66.187,0,No,1:24.364,,Gap,66.187,0,6675.281,6741.468,12,True,"Finished, lead lap",True,False,True,False,0,22
+2026,Italy,13,55,Carlos Sainz,Williams,13,53,74.117,0,No,1:25.683,,Gap,74.117,0,6675.281,6749.398,13,True,"Finished, lead lap",True,False,True,False,0,22
+2026,Italy,14,30,Liam Lawson,Red Bull Racing,22,53,75.609,0,No,1:25.578,,Gap,75.609,0,6675.281,6750.89,14,True,"Finished, lead lap",True,False,True,False,8,22
+2026,Italy,15,87,Oliver Bearman,Haas,11,53,78.958,0,No,1:26.356,,Gap,78.958,0,6675.281,6754.239,15,True,"Finished, lead lap",True,False,True,False,-4,22
+2026,Italy,16,31,Esteban Ocon,Haas,14,52,+1 lap,0,No,1:25.711,,Laps behind,,1,6675.281,,16,True,"Finished, lapped",True,False,True,False,-2,22
+2026,Italy,17,23,Alexander Albon,Williams,20,52,+1 lap,0,No,1:25.341,,Laps behind,,1,6675.281,,17,True,"Finished, lapped",True,False,True,False,3,22
+2026,Italy,18,11,Sergio Perez,Cadillac,17,52,+1 lap,0,No,1:26.914,,Laps behind,,1,6675.281,,18,True,"Finished, lapped",True,False,True,False,-1,22
+2026,Italy,19,77,Valtteri Bottas,Cadillac,16,51,+2 laps,0,No,1:27.325,,Laps behind,,2,6675.281,,19,True,"Finished, lapped",True,False,True,False,-3,22
+2026,Italy,NC,18,Lance Stroll,Aston Martin,18,26,DNF,0,No,1:28.415,,DNF,,,6675.281,,,False,Retired,True,True,False,False,,22
+2026,Italy,NC,14,Fernando Alonso,Aston Martin,21,23,DNF,0,No,1:27.961,,DNF,,,6675.281,,,False,Retired,True,True,False,False,,22
+2026,Italy,NC,16,Charles Leclerc,Ferrari,3,1,DNF,0,No,,,DNF,,,6675.281,,,False,Retired,True,True,False,False,,22
+2026,Spain,1,12,Kimi Antonelli,Mercedes,2,57,1:34:23.754,25,No,1:36.030,,Race time,0.0,0,5663.754,5663.754,1,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Spain,2,3,Max Verstappen,Red Bull Racing,3,57,4.351,18,No,1:36.760,,Gap,4.351,0,5663.754,5668.105,2,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Spain,3,1,Lando Norris,McLaren,1,57,5.089,15,No,1:36.680,,Gap,5.089,0,5663.754,5668.843,3,True,"Finished, lead lap",True,False,True,True,-2,22
+2026,Spain,4,16,Charles Leclerc,Ferrari,5,57,29.116,12,No,1:36.063,,Gap,29.116,0,5663.754,5692.87,4,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Spain,5,63,George Russell,Mercedes,6,57,29.829,10,Yes,1:35.587,,Gap,29.829,0,5663.754,5693.583,5,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Spain,6,30,Liam Lawson,Red Bull Racing,8,57,86.746,8,No,1:36.846,,Gap,86.746,0,5663.754,5750.5,6,True,"Finished, lead lap",True,False,True,True,2,22
+2026,Spain,7,43,Franco Colapinto,Alpine,9,57,94.281,6,No,1:37.321,,Gap,94.281,0,5663.754,5758.035,7,True,"Finished, lead lap",True,False,True,True,2,22
+2026,Spain,8,81,Oscar Piastri,McLaren,7,57,95.839,4,No,1:37.226,,Gap,95.839,0,5663.754,5759.593,8,True,"Finished, lead lap",True,False,True,True,-1,22
+2026,Spain,9,41,Arvid Lindblad,Racing Bulls,10,56,+1 lap,2,No,1:38.211,,Laps behind,,1,5663.754,,9,True,"Finished, lapped",True,False,True,True,1,22
+2026,Spain,10,27,Nico Hulkenberg,Audi,11,56,+1 lap,1,No,1:38.114,,Laps behind,,1,5663.754,,10,True,"Finished, lapped",True,False,True,True,1,22
+2026,Spain,11,31,Esteban Ocon,Haas,13,56,+1 lap,0,No,1:38.119,,Laps behind,,1,5663.754,,11,True,"Finished, lapped",True,False,True,False,2,22
+2026,Spain,12,10,Pierre Gasly,Alpine,14,56,+1 lap,0,No,1:38.141,,Laps behind,,1,5663.754,,12,True,"Finished, lapped",True,False,True,False,2,22
+2026,Spain,13,5,Gabriel Bortoleto,Audi,12,56,+1 lap,0,No,1:37.837,,Laps behind,,1,5663.754,,13,True,"Finished, lapped",True,False,True,False,-1,22
+2026,Spain,14,22,Yuki Tsunoda,Racing Bulls,15,56,+1 lap,0,No,1:38.396,,Laps behind,,1,5663.754,,14,True,"Finished, lapped",True,False,True,False,1,22
+2026,Spain,15,23,Alexander Albon,Williams,16,56,+1 lap,0,No,1:39.397,,Laps behind,,1,5663.754,,15,True,"Finished, lapped",True,False,True,False,1,22
+2026,Spain,16,87,Oliver Bearman,Haas,22,56,+1 lap,0,No,1:37.308,,Laps behind,,1,5663.754,,16,True,"Finished, lapped",True,False,True,False,6,22
+2026,Spain,17,14,Fernando Alonso,Aston Martin,17,55,+2 laps,0,No,1:39.003,,Laps behind,,2,5663.754,,17,True,"Finished, lapped",True,False,True,False,0,22
+2026,Spain,18,77,Valtteri Bottas,Cadillac,19,54,+3 laps,0,No,1:39.130,,Laps behind,,3,5663.754,,18,True,"Finished, lapped",True,False,True,False,1,22
+2026,Spain,NC,55,Carlos Sainz,Williams,20,43,DNF,0,No,1:40.195,,DNF,,,5663.754,,,False,Retired,True,True,False,False,,22
+2026,Spain,NC,11,Sergio Perez,Cadillac,18,31,DNF,0,No,1:41.116,,DNF,,,5663.754,,,False,Retired,True,True,False,False,,22
+2026,Spain,NC,18,Lance Stroll,Aston Martin,21,12,DNF,0,No,1:43.462,,DNF,,,5663.754,,,False,Retired,True,True,False,False,,22
+2026,Spain,NC,44,Lewis Hamilton,Ferrari,4,6,DNF,0,No,1:39.839,,DNF,,,5663.754,,,False,Retired,True,True,False,False,,22
+2026,Azerbaijan,1,63,George Russell,Mercedes,1,51,1:38:02.143,25,Yes,1:44.916,,Race time,0.0,0,5882.143,5882.143,1,True,"Finished, lead lap",True,False,True,True,0,22
+2026,Azerbaijan,2,3,Max Verstappen,Red Bull Racing,8,51,0.196,18,No,1:44.993,,Gap,0.196,0,5882.143,5882.339,2,True,"Finished, lead lap",True,False,True,True,6,22
+2026,Azerbaijan,3,6,Isack Hadjar,Red Bull Racing,4,51,10.704,15,No,1:45.618,,Gap,10.704,0,5882.143,5892.847,3,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Azerbaijan,4,16,Charles Leclerc,Ferrari,2,51,14.136,12,No,1:45.784,,Gap,14.136,0,5882.143,5896.279,4,True,"Finished, lead lap",True,False,True,True,-2,22
+2026,Azerbaijan,5,12,Kimi Antonelli,Mercedes,16,51,14.512,10,No,1:45.413,,Gap,14.512,0,5882.143,5896.655,5,True,"Finished, lead lap",True,False,True,True,11,22
+2026,Azerbaijan,6,44,Lewis Hamilton,Ferrari,6,51,22.382,8,No,1:46.170,,Gap,22.382,0,5882.143,5904.525,6,True,"Finished, lead lap",True,False,True,True,0,22
+2026,Azerbaijan,7,41,Arvid Lindblad,Racing Bulls,15,51,31.159,6,No,1:46.849,,Gap,31.159,0,5882.143,5913.302,7,True,"Finished, lead lap",True,False,True,True,8,22
+2026,Azerbaijan,8,31,Esteban Ocon,Haas,13,51,31.189,4,No,1:47.068,,Gap,31.189,0,5882.143,5913.332,8,True,"Finished, lead lap",True,False,True,True,5,22
+2026,Azerbaijan,9,87,Oliver Bearman,Haas,10,51,31.929,2,No,1:46.978,,Gap,31.929,0,5882.143,5914.072,9,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Azerbaijan,10,55,Carlos Sainz,Williams,14,51,32.416,1,No,1:46.737,,Gap,32.416,0,5882.143,5914.559,10,True,"Finished, lead lap",True,False,True,True,4,22
+2026,Azerbaijan,11,27,Nico Hulkenberg,Audi,18,51,33.231,0,No,1:46.850,,Gap,33.231,0,5882.143,5915.374,11,True,"Finished, lead lap",True,False,True,False,7,22
+2026,Azerbaijan,12,30,Liam Lawson,Racing Bulls,11,51,34.013,0,No,1:46.906,,Gap,34.013,0,5882.143,5916.156,12,True,"Finished, lead lap",True,False,True,False,-1,22
+2026,Azerbaijan,13,81,Oscar Piastri,McLaren,3,51,36.401,0,No,1:46.602,,Gap,36.401,0,5882.143,5918.544,13,True,"Finished, lead lap",True,False,True,False,-10,22
+2026,Azerbaijan,14,11,Sergio Perez,Cadillac,20,51,41.4,0,No,1:47.363,,Gap,41.4,0,5882.143,5923.543,14,True,"Finished, lead lap",True,False,True,False,6,22
+2026,Azerbaijan,15,5,Gabriel Bortoleto,Audi,17,51,44.23,0,No,1:46.336,,Gap,44.23,0,5882.143,5926.373,15,True,"Finished, lead lap",True,False,True,False,2,22
+2026,Azerbaijan,16,77,Valtteri Bottas,Cadillac,19,49,DNF,0,No,1:48.852,,DNF,,,5882.143,,16,True,"Retired, classified",True,True,False,False,3,22
+2026,Azerbaijan,NC,43,Franco Colapinto,Alpine,9,36,DNF,0,No,1:48.484,,DNF,,,5882.143,,,False,Retired,True,True,False,False,,22
+2026,Azerbaijan,NC,10,Pierre Gasly,Alpine,7,35,DNF,0,No,1:47.822,,DNF,,,5882.143,,,False,Retired,True,True,False,False,,22
+2026,Azerbaijan,NC,1,Lando Norris,McLaren,5,35,DNF,0,No,1:47.761,,DNF,,,5882.143,,,False,Retired,True,True,False,False,,22
+2026,Azerbaijan,NC,23,Alexander Albon,Williams,12,29,DNF,0,No,1:48.443,,DNF,,,5882.143,,,False,Retired,True,True,False,False,,22
+2026,Azerbaijan,NC,14,Fernando Alonso,Aston Martin,21,20,DNF,0,No,1:50.968,,DNF,,,5882.143,,,False,Retired,True,True,False,False,,22
+2026,Azerbaijan,NC,18,Lance Stroll,Aston Martin,22,7,DNF,0,No,1:51.723,,DNF,,,5882.143,,,False,Retired,True,True,False,False,,22
+2026,Bahrain,1,3,Max Verstappen,Red Bull Racing,1,55,1:47:14.808,25,Yes,1:38.220,,Race time,0.0,0,6434.808,6434.808,1,True,"Finished, lead lap",True,False,True,True,0,22
+2026,Bahrain,2,12,Kimi Antonelli,Mercedes,3,55,2.307,18,No,1:38.589,,Gap,2.307,0,6434.808,6437.115,2,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Bahrain,3,44,Lewis Hamilton,Ferrari,2,55,4.919,15,No,1:38.610,,Gap,4.919,0,6434.808,6439.727,3,True,"Finished, lead lap",True,False,True,True,-1,22
+2026,Bahrain,4,16,Charles Leclerc,Ferrari,4,55,7.258,12,No,1:39.336,,Gap,7.258,0,6434.808,6442.066,4,True,"Finished, lead lap",True,False,True,True,0,22
+2026,Bahrain,5,6,Isack Hadjar,Red Bull Racing,8,55,8.571,10,No,1:39.792,,Gap,8.571,0,6434.808,6443.379,5,True,"Finished, lead lap",True,False,True,True,3,22
+2026,Bahrain,6,81,Oscar Piastri,McLaren,6,55,9.454,8,No,1:39.485,,Gap,9.454,0,6434.808,6444.262,6,True,"Finished, lead lap",True,False,True,True,0,22
+2026,Bahrain,7,30,Liam Lawson,Racing Bulls,11,55,12.753,6,No,1:40.254,,Gap,12.753,0,6434.808,6447.561,7,True,"Finished, lead lap",True,False,True,True,4,22
+2026,Bahrain,8,14,Fernando Alonso,Aston Martin,12,55,13.372,4,No,1:40.353,,Gap,13.372,0,6434.808,6448.18,8,True,"Finished, lead lap",True,False,True,True,4,22
+2026,Bahrain,9,1,Lando Norris,McLaren,5,55,13.993,2,No,1:39.970,,Gap,13.993,0,6434.808,6448.801,9,True,"Finished, lead lap",True,False,True,True,-4,22
+2026,Bahrain,10,41,Arvid Lindblad,Racing Bulls,22,55,15.928,1,No,1:40.315,,Gap,15.928,0,6434.808,6450.736,10,True,"Finished, lead lap",True,False,True,True,12,22
+2026,Bahrain,11,27,Nico Hulkenberg,Audi,15,55,17.404,0,No,1:41.394,,Gap,17.404,0,6434.808,6452.212,11,True,"Finished, lead lap",True,False,True,False,4,22
+2026,Bahrain,12,18,Lance Stroll,Aston Martin,14,55,18.052,0,No,1:41.248,,Gap,18.052,0,6434.808,6452.86,12,True,"Finished, lead lap",True,False,True,False,2,22
+2026,Bahrain,13,43,Franco Colapinto,Alpine,21,55,18.997,0,No,1:40.988,,Gap,18.997,0,6434.808,6453.805,13,True,"Finished, lead lap",True,False,True,False,8,22
+2026,Bahrain,14,87,Oliver Bearman,Haas,16,55,22.305,0,No,1:40.366,,Gap,22.305,0,6434.808,6457.113,14,True,"Finished, lead lap",True,False,True,False,2,22
+2026,Bahrain,15,31,Esteban Ocon,Haas,17,55,22.532,0,No,1:42.062,,Gap,22.532,0,6434.808,6457.34,15,True,"Finished, lead lap",True,False,True,False,2,22
+2026,Bahrain,16,10,Pierre Gasly,Alpine,9,55,23.315,0,No,1:41.514,,Gap,23.315,0,6434.808,6458.123,16,True,"Finished, lead lap",True,False,True,False,-7,22
+2026,Bahrain,17,55,Carlos Sainz,Williams,13,55,25.431,0,No,1:41.738,,Gap,25.431,0,6434.808,6460.239,17,True,"Finished, lead lap",True,False,True,False,-4,22
+2026,Bahrain,18,5,Gabriel Bortoleto,Audi,10,55,28.233,0,No,1:41.382,,Gap,28.233,0,6434.808,6463.041,18,True,"Finished, lead lap",True,False,True,False,-8,22
+2026,Bahrain,19,11,Sergio Perez,Cadillac,20,55,29.31,0,No,1:42.688,,Gap,29.31,0,6434.808,6464.118,19,True,"Finished, lead lap",True,False,True,False,1,22
+2026,Bahrain,20,63,George Russell,Mercedes,7,49,DNF,0,No,1:40.715,,DNF,,,6434.808,,20,True,"Retired, classified",True,True,False,False,-13,22
+2026,Bahrain,NC,23,Alexander Albon,Williams,18,41,DNF,0,No,1:42.284,,DNF,,,6434.808,,,False,Retired,True,True,False,False,,22
+2026,Bahrain,NC,77,Valtteri Bottas,Cadillac,19,7,DNF,0,No,1:59.953,,DNF,,,6434.808,,,False,Retired,True,True,False,False,,22
+2026,Singapore,1,3,Max Verstappen,Red Bull Racing,1,62,1:42:00.785,25,No,1:36.201,,Race time,0.0,0,6120.785,6120.785,1,True,"Finished, lead lap",True,False,True,True,0,22
+2026,Singapore,2,16,Charles Leclerc,Ferrari,2,62,7.335,18,Yes,1:35.202,,Gap,7.335,0,6120.785,6128.12,2,True,"Finished, lead lap",True,False,True,True,0,22
+2026,Singapore,3,12,Kimi Antonelli,Mercedes,4,62,24.573,15,No,1:35.589,,Gap,24.573,0,6120.785,6145.358,3,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Singapore,4,1,Lando Norris,McLaren,5,62,40.506,12,No,1:36.282,,Gap,40.506,0,6120.785,6161.291,4,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Singapore,5,81,Oscar Piastri,McLaren,6,62,49.644,10,No,1:35.665,,Gap,49.644,0,6120.785,6170.429,5,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Singapore,6,44,Lewis Hamilton,Ferrari,3,62,53.188,8,No,1:36.922,,Gap,53.188,0,6120.785,6173.973,6,True,"Finished, lead lap",True,False,True,True,-3,22
+2026,Singapore,7,30,Liam Lawson,Racing Bulls,8,62,81.666,6,No,1:37.193,,Gap,81.666,0,6120.785,6202.451,7,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Singapore,8,27,Nico Hulkenberg,Audi,10,62,83.386,4,No,1:37.055,,Gap,83.386,0,6120.785,6204.171,8,True,"Finished, lead lap",True,False,True,True,2,22
+2026,Singapore,9,63,George Russell,Mercedes,19,62,84.677,2,No,1:36.722,,Gap,84.677,0,6120.785,6205.462,9,True,"Finished, lead lap",True,False,True,True,10,22
+2026,Singapore,10,6,Isack Hadjar,Red Bull Racing,22,62,90.862,1,No,1:35.917,,Gap,90.862,0,6120.785,6211.647,10,True,"Finished, lead lap",True,False,True,True,12,22
+2026,Singapore,11,10,Pierre Gasly,Alpine,7,61,+1 lap,0,No,1:37.390,,Laps behind,,1,6120.785,,11,True,"Finished, lapped",True,False,True,False,-4,22
+2026,Singapore,12,87,Oliver Bearman,Haas,11,61,+1 lap,0,No,1:37.556,,Laps behind,,1,6120.785,,12,True,"Finished, lapped",True,False,True,False,-1,22
+2026,Singapore,13,31,Esteban Ocon,Haas,12,61,+1 lap,0,No,1:38.129,,Laps behind,,1,6120.785,,13,True,"Finished, lapped",True,False,True,False,-1,22
+2026,Singapore,14,55,Carlos Sainz,Williams,13,61,+1 lap,0,No,1:38.326,,Laps behind,,1,6120.785,,14,True,"Finished, lapped",True,False,True,False,-1,22
+2026,Singapore,15,41,Arvid Lindblad,Racing Bulls,9,61,+1 lap,0,No,1:38.154,,Laps behind,,1,6120.785,,15,True,"Finished, lapped",True,False,True,False,-6,22
+2026,Singapore,16,14,Fernando Alonso,Aston Martin,20,61,+1 lap,0,No,1:38.032,,Laps behind,,1,6120.785,,16,True,"Finished, lapped",True,False,True,False,4,22
+2026,Singapore,17,11,Sergio Perez,Cadillac,17,60,+2 laps,0,No,1:38.574,,Laps behind,,2,6120.785,,17,True,"Finished, lapped",True,False,True,False,0,22
+2026,Singapore,18,23,Alexander Albon,Williams,16,59,DNF,0,No,1:37.436,,DNF,,,6120.785,,18,True,"Retired, classified",True,True,False,False,-2,22
+2026,Singapore,19,77,Valtteri Bottas,Cadillac,18,59,+3 laps,0,No,1:40.171,,Laps behind,,3,6120.785,,19,True,"Finished, lapped",True,False,True,False,-1,22
+2026,Singapore,NC,18,Lance Stroll,Aston Martin,21,36,DNF,0,No,1:39.137,,DNF,,,6120.785,,,False,Retired,True,True,False,False,,22
+2026,Singapore,NC,43,Franco Colapinto,Alpine,15,29,DNF,0,No,1:39.265,,DNF,,,6120.785,,,False,Retired,True,True,False,False,,22
+2026,Singapore,NC,5,Gabriel Bortoleto,Audi,14,7,DNF,0,No,1:40.486,,DNF,,,6120.785,,,False,Retired,True,True,False,False,,22
+2026,United States,1,12,Kimi Antonelli,Mercedes,1,56,1:35:16.650,25,No,1:39.086,,Race time,0.0,0,5716.65,5716.65,1,True,"Finished, lead lap",True,False,True,True,0,22
+2026,United States,2,16,Charles Leclerc,Ferrari,4,56,13.078,18,Yes,1:37.976,,Gap,13.078,0,5716.65,5729.728,2,True,"Finished, lead lap",True,False,True,True,2,22
+2026,United States,3,3,Max Verstappen,Red Bull Racing,2,56,17.485,15,No,1:39.231,,Gap,17.485,0,5716.65,5734.135,3,True,"Finished, lead lap",True,False,True,True,-1,22
+2026,United States,4,44,Lewis Hamilton,Ferrari,5,56,18.515,12,No,1:38.457,,Gap,18.515,0,5716.65,5735.165,4,True,"Finished, lead lap",True,False,True,True,1,22
+2026,United States,5,1,Lando Norris,McLaren,8,56,30.521,10,No,1:39.811,,Gap,30.521,0,5716.65,5747.171,5,True,"Finished, lead lap",True,False,True,True,3,22
+2026,United States,6,6,Isack Hadjar,Red Bull Racing,3,56,34.373,8,No,1:39.399,,Gap,34.373,0,5716.65,5751.023,6,True,"Finished, lead lap",True,False,True,True,-3,22
+2026,United States,7,81,Oscar Piastri,McLaren,7,56,52.674,6,No,1:40.328,,Gap,52.674,0,5716.65,5769.324,7,True,"Finished, lead lap",True,False,True,True,0,22
+2026,United States,8,63,George Russell,Mercedes,6,56,54.303,4,No,1:39.928,,Gap,54.303,0,5716.65,5770.953,8,True,"Finished, lead lap",True,False,True,True,-2,22
+2026,United States,9,30,Liam Lawson,Racing Bulls,9,56,79.183,2,No,1:39.652,,Gap,79.183,0,5716.65,5795.833,9,True,"Finished, lead lap",True,False,True,True,0,22
+2026,United States,10,10,Pierre Gasly,Alpine,10,56,87.516,1,No,1:40.193,,Gap,87.516,0,5716.65,5804.166,10,True,"Finished, lead lap",True,False,True,True,0,22
+2026,United States,11,27,Nico Hulkenberg,Audi,11,56,94.945,0,No,1:40.323,,Gap,94.945,0,5716.65,5811.595,11,True,"Finished, lead lap",True,False,True,False,0,22
+2026,United States,12,41,Arvid Lindblad,Racing Bulls,14,55,+1 lap,0,No,1:39.422,,Laps behind,,1,5716.65,,12,True,"Finished, lapped",True,False,True,False,2,22
+2026,United States,13,5,Gabriel Bortoleto,Audi,21,55,+1 lap,0,No,1:38.393,,Laps behind,,1,5716.65,,13,True,"Finished, lapped",True,False,True,False,8,22
+2026,United States,14,31,Esteban Ocon,Haas,15,55,+1 lap,0,No,1:41.418,,Laps behind,,1,5716.65,,14,True,"Finished, lapped",True,False,True,False,1,22
+2026,United States,15,18,Lance Stroll,Aston Martin,22,55,+1 lap,0,No,1:40.189,,Laps behind,,1,5716.65,,15,True,"Finished, lapped",True,False,True,False,7,22
+2026,United States,16,14,Fernando Alonso,Aston Martin,12,55,+1 lap,0,No,1:39.841,,Laps behind,,1,5716.65,,16,True,"Finished, lapped",True,False,True,False,-4,22
+2026,United States,17,23,Alexander Albon,Williams,17,55,+1 lap,0,No,1:41.132,,Laps behind,,1,5716.65,,17,True,"Finished, lapped",True,False,True,False,0,22
+2026,United States,18,55,Carlos Sainz,Williams,16,55,+1 lap,0,No,1:40.353,,Laps behind,,1,5716.65,,18,True,"Finished, lapped",True,False,True,False,-2,22
+2026,United States,19,11,Sergio Perez,Cadillac,18,55,+1 lap,0,No,1:41.680,,Laps behind,,1,5716.65,,19,True,"Finished, lapped",True,False,True,False,-1,22
+2026,United States,NC,77,Valtteri Bottas,Cadillac,19,48,DNF,0,No,1:42.012,,DNF,,,5716.65,,,False,Retired,True,True,False,False,,22
+2026,United States,NC,43,Franco Colapinto,Alpine,20,35,DNF,0,No,1:41.087,,DNF,,,5716.65,,,False,Retired,True,True,False,False,,22
+2026,United States,NC,87,Oliver Bearman,Haas,13,24,DNF,0,No,1:42.107,,DNF,,,5716.65,,,False,Retired,True,True,False,False,,22
+2026,Mexico,1,3,Max Verstappen,Red Bull Racing,5,71,2:20:28.772,25,No,1:19.328,,Race time,0.0,0,8428.772,8428.772,1,True,"Finished, lead lap",True,False,True,True,4,22
+2026,Mexico,2,44,Lewis Hamilton,Ferrari,1,71,0.799,18,Yes,1:19.268,,Gap,0.799,0,8428.772,8429.571,2,True,"Finished, lead lap",True,False,True,True,-1,22
+2026,Mexico,3,12,Kimi Antonelli,Mercedes,4,71,4.006,15,No,1:19.427,,Gap,4.006,0,8428.772,8432.778,3,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Mexico,4,16,Charles Leclerc,Ferrari,3,71,10.707,12,No,1:19.851,,Gap,10.707,0,8428.772,8439.479,4,True,"Finished, lead lap",True,False,True,True,-1,22
+2026,Mexico,5,1,Lando Norris,McLaren,6,71,11.778,10,No,1:19.800,,Gap,11.778,0,8428.772,8440.55,5,True,"Finished, lead lap",True,False,True,True,1,22
+2026,Mexico,6,63,George Russell,Mercedes,2,71,12.263,8,No,1:20.147,,Gap,12.263,0,8428.772,8441.035,6,True,"Finished, lead lap",True,False,True,True,-4,22
+2026,Mexico,7,30,Liam Lawson,Racing Bulls,22,71,20.899,6,No,1:20.713,,Gap,20.899,0,8428.772,8449.671,7,True,"Finished, lead lap",True,False,True,True,15,22
+2026,Mexico,8,5,Gabriel Bortoleto,Audi,13,71,22.041,4,No,1:20.872,,Gap,22.041,0,8428.772,8450.813,8,True,"Finished, lead lap",True,False,True,True,5,22
+2026,Mexico,9,6,Isack Hadjar,Red Bull Racing,7,71,22.503,2,No,1:20.244,,Gap,22.503,0,8428.772,8451.275,9,True,"Finished, lead lap",True,False,True,True,-2,22
+2026,Mexico,10,50,Ryo Hirakawa,Haas,18,71,25.373,1,No,1:20.984,,Gap,25.373,0,8428.772,8454.145,10,True,"Finished, lead lap",True,False,True,True,8,22
+2026,Mexico,11,23,Alexander Albon,Williams,16,71,27.562,0,No,1:21.114,,Gap,27.562,0,8428.772,8456.334,11,True,"Finished, lead lap",True,False,True,False,5,22
+2026,Mexico,12,55,Carlos Sainz,Williams,15,71,28.638,0,No,1:21.339,,Gap,28.638,0,8428.772,8457.41,12,True,"Finished, lead lap",True,False,True,False,3,22
+2026,Mexico,13,81,Oscar Piastri,McLaren,12,71,29.475,0,No,1:20.690,,Gap,29.475,0,8428.772,8458.247,13,True,"Finished, lead lap",True,False,True,False,-1,22
+2026,Mexico,14,27,Nico Hulkenberg,Audi,10,71,29.977,0,No,1:20.732,,Gap,29.977,0,8428.772,8458.749,14,True,"Finished, lead lap",True,False,True,False,-4,22
+2026,Mexico,15,43,Franco Colapinto,Alpine,11,71,30.204,0,No,1:20.750,,Gap,30.204,0,8428.772,8458.976,15,True,"Finished, lead lap",True,False,True,False,-4,22
+2026,Mexico,16,11,Sergio Perez,Cadillac,20,71,30.695,0,No,1:21.256,,Gap,30.695,0,8428.772,8459.467,16,True,"Finished, lead lap",True,False,True,False,4,22
+2026,Mexico,17,10,Pierre Gasly,Alpine,9,71,51.483,0,No,1:20.754,,Gap,51.483,0,8428.772,8480.255,17,True,"Finished, lead lap",True,False,True,False,-8,22
+2026,Mexico,NC,41,Arvid Lindblad,Racing Bulls,8,58,DNF,0,No,1:20.555,,DNF,,,8428.772,,,False,Retired,True,True,False,False,,22
+2026,Mexico,NC,87,Oliver Bearman,Haas,14,47,DNF,0,No,1:21.068,,DNF,,,8428.772,,,False,Retired,True,True,False,False,,22
+2026,Mexico,NC,77,Valtteri Bottas,Cadillac,21,42,DNF,0,No,1:22.487,,DNF,,,8428.772,,,False,Retired,True,True,False,False,,22
+2026,Mexico,NC,18,Lance Stroll,Aston Martin,19,5,DNF,0,No,1:23.696,,DNF,,,8428.772,,,False,Retired,True,True,False,False,,22
+2026,Mexico,NC,14,Fernando Alonso,Aston Martin,17,5,DNF,0,No,1:23.544,,DNF,,,8428.772,,,False,Retired,True,True,False,False,,22

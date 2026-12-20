@@ -1,0 +1,22 @@
+Season,Team,Team ID,Engine Supplier,Team Finance,Team 2026 Name,Engine Changed 2026,Has 2025 History,Note,In Finance Analysis,Midfield Q3
+2025,McLaren Mercedes,mclaren,Mercedes,McLaren,McLaren,False,True,,True,False
+2025,Ferrari,ferrari,Ferrari,Ferrari,Ferrari,False,True,,True,False
+2025,Red Bull Racing Honda RBPT,red_bull_racing,Honda RBPT,Red Bull Racing,Red Bull Racing,False,True,Own Red Bull Ford power unit from 2026,True,False
+2025,Mercedes,mercedes,Mercedes,Mercedes,Mercedes,False,True,,True,False
+2025,Aston Martin Aramco Mercedes,aston_martin,Mercedes,Aston Martin,Aston Martin,False,True,Switched from Mercedes to Honda power unit in 2026,True,True
+2025,Alpine Renault,alpine,Renault,Alpine,Alpine,False,True,Switched from Renault to Mercedes power unit in 2026,True,True
+2025,Haas Ferrari,haas,Ferrari,Haas,Haas,False,True,,True,True
+2025,Racing Bulls Honda RBPT,racing_bulls,Honda RBPT,Racing Bulls,Racing Bulls,False,True,Red Bull junior team (formerly RB / AlphaTauri),True,True
+2025,Williams Mercedes,williams,Mercedes,Williams,Williams,False,True,,True,True
+2025,Kick Sauber Ferrari,audi,Ferrari,Audi,Audi,False,True,"Sauber (2025, 'Kick Sauber') became Audi works team in 2026",True,True
+2026,McLaren,mclaren,Mercedes,McLaren,McLaren,False,True,,True,False
+2026,Ferrari,ferrari,Ferrari,Ferrari,Ferrari,False,True,,True,False
+2026,Red Bull Racing,red_bull_racing,Red Bull Ford,Red Bull Racing,Red Bull Racing,True,True,Own Red Bull Ford power unit from 2026,True,False
+2026,Mercedes,mercedes,Mercedes,Mercedes,Mercedes,False,True,,True,False
+2026,Aston Martin,aston_martin,Honda,Aston Martin,Aston Martin,True,True,Switched from Mercedes to Honda power unit in 2026,True,True
+2026,Alpine,alpine,Mercedes,Alpine,Alpine,True,True,Switched from Renault to Mercedes power unit in 2026,True,True
+2026,Haas,haas,Ferrari,Haas,Haas,False,True,,True,True
+2026,Racing Bulls,racing_bulls,Red Bull Ford,Racing Bulls,Racing Bulls,True,True,Red Bull junior team (formerly RB / AlphaTauri),True,True
+2026,Williams,williams,Mercedes,Williams,Williams,False,True,,True,True
+2026,Audi,audi,Audi,Audi,Audi,True,True,"Sauber (2025, 'Kick Sauber') became Audi works team in 2026",True,True
+2026,Cadillac,cadillac,Ferrari,,Cadillac,False,False,New 11th team in 2026 - no 2025 results or finance data,False,False

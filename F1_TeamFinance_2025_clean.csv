@@ -1,0 +1,11 @@
+Team ID,Team Finance,Valuation Rank 2025,Valuation 2025 (USD m),Revenue 2024 (USD m),Operating Profit 2024 (USD m),Operating Margin 2024 (%),Revenue Multiple,Has Finance Data,Finance Note,Source,Midfield Q3
+ferrari,Ferrari,1,6400.0,725.0,152.0,21.0,8.83,True,"Published estimate, not audited",Sportico F1 team valuations 2025 (valuation 2025; revenue & operating profit FY2024),False
+mercedes,Mercedes,2,5880.0,812.0,205.0,25.2,7.24,True,"Published estimate, not audited",Sportico F1 team valuations 2025 (valuation 2025; revenue & operating profit FY2024),False
+mclaren,McLaren,3,4730.0,677.0,74.0,10.9,6.99,True,"Published estimate, not audited",Sportico F1 team valuations 2025 (valuation 2025; revenue & operating profit FY2024),False
+red_bull_racing,Red Bull Racing,4,4320.0,628.0,27.0,4.3,6.88,True,"Published estimate, not audited",Sportico F1 team valuations 2025 (valuation 2025; revenue & operating profit FY2024),False
+aston_martin,Aston Martin,5,3000.0,372.0,-12.0,-3.2,8.06,True,"Published estimate, not audited",Sportico F1 team valuations 2025 (valuation 2025; revenue & operating profit FY2024),True
+alpine,Alpine,6,2140.0,255.0,-35.0,-13.7,8.39,True,"Published estimate, not audited",Sportico F1 team valuations 2025 (valuation 2025; revenue & operating profit FY2024),True
+williams,Williams,7,2080.0,305.0,-13.0,-4.3,6.82,True,"Published estimate, not audited",Sportico F1 team valuations 2025 (valuation 2025; revenue & operating profit FY2024),True
+racing_bulls,Racing Bulls,8,2050.0,274.0,3.9,1.4,7.48,True,"Published estimate, not audited",Sportico F1 team valuations 2025 (valuation 2025; revenue & operating profit FY2024),True
+audi,Audi,9,1880.0,243.0,14.0,5.8,7.74,True,"Published estimate, not audited",Sportico F1 team valuations 2025 (valuation 2025; revenue & operating profit FY2024),True
+haas,Haas,10,1680.0,209.0,9.6,4.6,8.04,True,"Published estimate, not audited",Sportico F1 team valuations 2025 (valuation 2025; revenue & operating profit FY2024),True
